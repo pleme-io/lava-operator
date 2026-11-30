@@ -1202,7 +1202,7 @@ dependencies = [
 
 [[package]]
 name = "lava-operator"
-version = "0.5.13"
+version = "0.5.14"
 dependencies = [
  "anyhow",
  "chrono",

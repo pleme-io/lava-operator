@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "cargo_lock_sha256": "9ec18e284cb0b32daf7518ff9cabf90c93981ba1d2e30a0f3c26aed916d48eaa",
+  "cargo_lock_sha256": "fa51605e47aac4961b63fde3152aac14683c20e8426e351ffe59574854ac07b3",
   "manifest_sha256": {
-    "Cargo.toml": "d39237f940b99544748d848cfb70e0058ab2167017ec13c689fa9966443cd172"
+    "Cargo.toml": "c80c4c06f0338baa807314e80587b920cc491fdee063fcc8a25d90edd59ea889"
   },
   "target_resolves": {
     "base": {
@@ -4331,7 +4331,7 @@
         "build_dependencies": [],
         "features": []
       },
-      "lava-operator-0.5.13": {
+      "lava-operator-0.5.14": {
         "runtime_dependencies": [
           {
             "name": "anyhow",
@@ -11239,7 +11239,7 @@
     "lava-eval-0.2.11": {
       "edition": "2024"
     },
-    "lava-operator-0.5.13": {
+    "lava-operator-0.5.14": {
       "edition": "2024",
       "lib_target": {
         "name": "lava_operator",
