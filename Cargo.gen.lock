@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "cargo_lock_sha256": "76ef2b10443134dcaf97eac5831dafff26089fd8be4c050fb67cf87f7a946c8a",
+  "cargo_lock_sha256": "9096a741630cc6762c5e4d1cf935d34615e8e42945b0205182799c30317a91f3",
   "manifest_sha256": {
-    "Cargo.toml": "8008b6554462908a585e8393cdad6a3719991d3c531301aa2777191e8d09baed"
+    "Cargo.toml": "b00d093d197b5e8d711d0a1aa505db2d71cfac0c6ba0a8d60028c09b563a2cf4"
   },
   "target_resolves": {
     "base": {
-      "ahash-0.8.12": {
+      "ahash-0.8.15": {
         "runtime_dependencies": [
           {
             "name": "cfg_if",
@@ -20,12 +20,24 @@
           },
           {
             "name": "getrandom",
-            "package_key": "getrandom-0.3.4",
+            "package_key": "getrandom-0.4.3",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
             "optional": true,
             "target": null,
+            "tree": "target"
+          },
+          {
+            "name": "getrandom",
+            "package_key": "getrandom-0.4.3",
+            "kind": "normal",
+            "features": [
+              "wasm_js"
+            ],
+            "uses_default_features": true,
+            "optional": false,
+            "target": "cfg(target_arch = \"wasm32\")",
             "tree": "target"
           },
           {
@@ -42,7 +54,7 @@
           },
           {
             "name": "zerocopy",
-            "package_key": "zerocopy-0.8.60",
+            "package_key": "zerocopy-0.8.66",
             "kind": "normal",
             "features": [
               "simd"
@@ -91,14 +103,14 @@
           "std"
         ]
       },
-      "allocator-api2-0.2.21": {
+      "allocator-api2-0.2.22": {
         "runtime_dependencies": [],
         "build_dependencies": [],
         "features": [
           "alloc"
         ]
       },
-      "anyhow-1.0.104": {
+      "anyhow-1.0.105": {
         "runtime_dependencies": [],
         "build_dependencies": [],
         "features": [
@@ -106,7 +118,7 @@
           "std"
         ]
       },
-      "arrayvec-0.7.8": {
+      "arrayvec-0.7.9": {
         "runtime_dependencies": [],
         "build_dependencies": [],
         "features": []
@@ -145,7 +157,7 @@
           },
           {
             "name": "pin_project_lite",
-            "package_key": "pin-project-lite-0.2.17",
+            "package_key": "pin-project-lite-0.2.18",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -181,7 +193,7 @@
           },
           {
             "name": "pin_project_lite",
-            "package_key": "pin-project-lite-0.2.17",
+            "package_key": "pin-project-lite-0.2.18",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -256,7 +268,7 @@
           },
           {
             "name": "syn",
-            "package_key": "syn-3.0.6",
+            "package_key": "syn-3.0.10",
             "kind": "normal",
             "features": [
               "clone-impls",
@@ -360,7 +372,7 @@
         "build_dependencies": [],
         "features": []
       },
-      "bytes-1.12.1": {
+      "bytes-1.12.2": {
         "runtime_dependencies": [],
         "build_dependencies": [],
         "features": [
@@ -368,11 +380,11 @@
           "std"
         ]
       },
-      "cc-1.6.0": {
+      "cc-1.12.0": {
         "runtime_dependencies": [
           {
             "name": "find_msvc_tools",
-            "package_key": "find-msvc-tools-0.1.14",
+            "package_key": "find-msvc-tools-0.1.16",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -456,9 +468,20 @@
         "build_dependencies": [],
         "features": []
       },
-      "constant_time_eq-0.4.2": {
+      "constant_time_eq-0.6.2": {
         "runtime_dependencies": [],
-        "build_dependencies": [],
+        "build_dependencies": [
+          {
+            "name": "rustversion",
+            "package_key": "rustversion-1.0.23",
+            "kind": "build",
+            "features": [],
+            "uses_default_features": true,
+            "optional": false,
+            "target": null,
+            "tree": "host"
+          }
+        ],
         "features": [
           "std"
         ]
@@ -644,7 +667,7 @@
           },
           {
             "name": "zeroize",
-            "package_key": "zeroize-1.9.1",
+            "package_key": "zeroize-1.9.2",
             "kind": "normal",
             "features": [],
             "uses_default_features": false,
@@ -773,7 +796,7 @@
           },
           {
             "name": "zeroize",
-            "package_key": "zeroize-1.9.1",
+            "package_key": "zeroize-1.9.2",
             "kind": "normal",
             "features": [],
             "uses_default_features": false,
@@ -895,7 +918,7 @@
           },
           {
             "name": "syn",
-            "package_key": "syn-3.0.6",
+            "package_key": "syn-3.0.10",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -907,16 +930,16 @@
         "build_dependencies": [],
         "features": []
       },
-      "equivalent-1.0.2": {
+      "equivalent-1.0.3": {
         "runtime_dependencies": [],
         "build_dependencies": [],
         "features": []
       },
-      "errno-0.3.14": {
+      "errno-0.3.15": {
         "runtime_dependencies": [
           {
             "name": "libc",
-            "package_key": "libc-0.2.190",
+            "package_key": "libc-0.2.191",
             "kind": "normal",
             "features": [],
             "uses_default_features": false,
@@ -926,7 +949,7 @@
           },
           {
             "name": "libc",
-            "package_key": "libc-0.2.190",
+            "package_key": "libc-0.2.191",
             "kind": "normal",
             "features": [],
             "uses_default_features": false,
@@ -936,7 +959,7 @@
           },
           {
             "name": "libc",
-            "package_key": "libc-0.2.190",
+            "package_key": "libc-0.2.191",
             "kind": "normal",
             "features": [],
             "uses_default_features": false,
@@ -965,7 +988,7 @@
           },
           {
             "name": "pin_project_lite",
-            "package_key": "pin-project-lite-0.2.17",
+            "package_key": "pin-project-lite-0.2.18",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -995,7 +1018,7 @@
           },
           {
             "name": "pin_project_lite",
-            "package_key": "pin-project-lite-0.2.17",
+            "package_key": "pin-project-lite-0.2.18",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -1010,7 +1033,7 @@
           "std"
         ]
       },
-      "find-msvc-tools-0.1.14": {
+      "find-msvc-tools-0.1.16": {
         "runtime_dependencies": [],
         "build_dependencies": [],
         "features": []
@@ -1028,7 +1051,12 @@
         "build_dependencies": [],
         "features": []
       },
-      "form_urlencoded-1.2.2": {
+      "foldhash-0.2.0": {
+        "runtime_dependencies": [],
+        "build_dependencies": [],
+        "features": []
+      },
+      "form_urlencoded-1.2.3": {
         "runtime_dependencies": [
           {
             "name": "percent_encoding",
@@ -1245,7 +1273,7 @@
           },
           {
             "name": "syn",
-            "package_key": "syn-3.0.6",
+            "package_key": "syn-3.0.10",
             "kind": "normal",
             "features": [
               "full"
@@ -1354,7 +1382,7 @@
           },
           {
             "name": "pin_project_lite",
-            "package_key": "pin-project-lite-0.2.17",
+            "package_key": "pin-project-lite-0.2.18",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -1390,7 +1418,7 @@
           "std"
         ]
       },
-      "gen-macros-0.1.51": {
+      "gen-macros-0.1.59": {
         "runtime_dependencies": [
           {
             "name": "proc_macro2",
@@ -1429,11 +1457,11 @@
         "build_dependencies": [],
         "features": []
       },
-      "gen-platform-0.1.51": {
+      "gen-platform-0.1.59": {
         "runtime_dependencies": [
           {
             "name": "gen_macros",
-            "package_key": "gen-macros-0.1.51",
+            "package_key": "gen-macros-0.1.59",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -1443,7 +1471,7 @@
           },
           {
             "name": "gen_types",
-            "package_key": "gen-types-0.1.51",
+            "package_key": "gen-types-0.1.59",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -1453,7 +1481,7 @@
           },
           {
             "name": "inventory",
-            "package_key": "inventory-0.3.24",
+            "package_key": "inventory-0.3.25",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -1475,7 +1503,7 @@
           },
           {
             "name": "serde_json",
-            "package_key": "serde_json-1.0.151",
+            "package_key": "serde_json-1.0.154",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -1497,11 +1525,11 @@
         "build_dependencies": [],
         "features": []
       },
-      "gen-types-0.1.51": {
+      "gen-types-0.1.59": {
         "runtime_dependencies": [
           {
             "name": "blake3",
-            "package_key": "blake3-1.8.7",
+            "package_key": "blake3-1.8.8",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -1535,7 +1563,7 @@
           },
           {
             "name": "inventory",
-            "package_key": "inventory-0.3.24",
+            "package_key": "inventory-0.3.25",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -1557,7 +1585,7 @@
           },
           {
             "name": "serde_json",
-            "package_key": "serde_json-1.0.151",
+            "package_key": "serde_json-1.0.154",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -1622,7 +1650,7 @@
           },
           {
             "name": "libc",
-            "package_key": "libc-0.2.190",
+            "package_key": "libc-0.2.191",
             "kind": "normal",
             "features": [],
             "uses_default_features": false,
@@ -1635,102 +1663,6 @@
         "features": [
           "std"
         ]
-      },
-      "getrandom-0.3.4": {
-        "runtime_dependencies": [
-          {
-            "name": "cfg_if",
-            "package_key": "cfg-if-1.0.5",
-            "kind": "normal",
-            "features": [],
-            "uses_default_features": true,
-            "optional": false,
-            "target": null,
-            "tree": "target"
-          },
-          {
-            "name": "libc",
-            "package_key": "libc-0.2.190",
-            "kind": "normal",
-            "features": [],
-            "uses_default_features": false,
-            "optional": false,
-            "target": "cfg(all(any(target_os = \"linux\", target_os = \"android\"), not(any(all(target_os = \"linux\", target_env = \"\"), getrandom_backend = \"custom\", getrandom_backend = \"linux_raw\", getrandom_backend = \"rdrand\", getrandom_backend = \"rndr\"))))",
-            "tree": "target"
-          },
-          {
-            "name": "libc",
-            "package_key": "libc-0.2.190",
-            "kind": "normal",
-            "features": [],
-            "uses_default_features": false,
-            "optional": false,
-            "target": "cfg(any(target_os = \"dragonfly\", target_os = \"freebsd\", target_os = \"hurd\", target_os = \"illumos\", target_os = \"cygwin\", all(target_os = \"horizon\", target_arch = \"arm\")))",
-            "tree": "target"
-          },
-          {
-            "name": "libc",
-            "package_key": "libc-0.2.190",
-            "kind": "normal",
-            "features": [],
-            "uses_default_features": false,
-            "optional": false,
-            "target": "cfg(any(target_os = \"haiku\", target_os = \"redox\", target_os = \"nto\", target_os = \"aix\"))",
-            "tree": "target"
-          },
-          {
-            "name": "libc",
-            "package_key": "libc-0.2.190",
-            "kind": "normal",
-            "features": [],
-            "uses_default_features": false,
-            "optional": false,
-            "target": "cfg(any(target_os = \"ios\", target_os = \"visionos\", target_os = \"watchos\", target_os = \"tvos\"))",
-            "tree": "target"
-          },
-          {
-            "name": "libc",
-            "package_key": "libc-0.2.190",
-            "kind": "normal",
-            "features": [],
-            "uses_default_features": false,
-            "optional": false,
-            "target": "cfg(any(target_os = \"macos\", target_os = \"openbsd\", target_os = \"vita\", target_os = \"emscripten\"))",
-            "tree": "target"
-          },
-          {
-            "name": "libc",
-            "package_key": "libc-0.2.190",
-            "kind": "normal",
-            "features": [],
-            "uses_default_features": false,
-            "optional": false,
-            "target": "cfg(target_os = \"netbsd\")",
-            "tree": "target"
-          },
-          {
-            "name": "libc",
-            "package_key": "libc-0.2.190",
-            "kind": "normal",
-            "features": [],
-            "uses_default_features": false,
-            "optional": false,
-            "target": "cfg(target_os = \"solaris\")",
-            "tree": "target"
-          },
-          {
-            "name": "libc",
-            "package_key": "libc-0.2.190",
-            "kind": "normal",
-            "features": [],
-            "uses_default_features": false,
-            "optional": false,
-            "target": "cfg(target_os = \"vxworks\")",
-            "tree": "target"
-          }
-        ],
-        "build_dependencies": [],
-        "features": []
       },
       "getrandom-0.4.3": {
         "runtime_dependencies": [
@@ -1746,7 +1678,7 @@
           },
           {
             "name": "libc",
-            "package_key": "libc-0.2.190",
+            "package_key": "libc-0.2.191",
             "kind": "normal",
             "features": [],
             "uses_default_features": false,
@@ -1756,7 +1688,7 @@
           },
           {
             "name": "libc",
-            "package_key": "libc-0.2.190",
+            "package_key": "libc-0.2.191",
             "kind": "normal",
             "features": [],
             "uses_default_features": false,
@@ -1766,7 +1698,7 @@
           },
           {
             "name": "libc",
-            "package_key": "libc-0.2.190",
+            "package_key": "libc-0.2.191",
             "kind": "normal",
             "features": [],
             "uses_default_features": false,
@@ -1776,7 +1708,7 @@
           },
           {
             "name": "libc",
-            "package_key": "libc-0.2.190",
+            "package_key": "libc-0.2.191",
             "kind": "normal",
             "features": [],
             "uses_default_features": false,
@@ -1786,7 +1718,7 @@
           },
           {
             "name": "libc",
-            "package_key": "libc-0.2.190",
+            "package_key": "libc-0.2.191",
             "kind": "normal",
             "features": [],
             "uses_default_features": false,
@@ -1796,7 +1728,7 @@
           },
           {
             "name": "libc",
-            "package_key": "libc-0.2.190",
+            "package_key": "libc-0.2.191",
             "kind": "normal",
             "features": [],
             "uses_default_features": false,
@@ -1806,7 +1738,7 @@
           },
           {
             "name": "libc",
-            "package_key": "libc-0.2.190",
+            "package_key": "libc-0.2.191",
             "kind": "normal",
             "features": [],
             "uses_default_features": false,
@@ -1816,7 +1748,7 @@
           },
           {
             "name": "libc",
-            "package_key": "libc-0.2.190",
+            "package_key": "libc-0.2.191",
             "kind": "normal",
             "features": [],
             "uses_default_features": false,
@@ -1826,13 +1758,15 @@
           }
         ],
         "build_dependencies": [],
-        "features": []
+        "features": [
+          "wasm_js"
+        ]
       },
       "hashbrown-0.15.5": {
         "runtime_dependencies": [
           {
             "name": "allocator_api2",
-            "package_key": "allocator-api2-0.2.21",
+            "package_key": "allocator-api2-0.2.22",
             "kind": "normal",
             "features": [
               "alloc"
@@ -1844,7 +1778,7 @@
           },
           {
             "name": "equivalent",
-            "package_key": "equivalent-1.0.2",
+            "package_key": "equivalent-1.0.3",
             "kind": "normal",
             "features": [],
             "uses_default_features": false,
@@ -1873,7 +1807,7 @@
           "raw-entry"
         ]
       },
-      "hashbrown-0.17.1": {
+      "hashbrown-0.17.2": {
         "runtime_dependencies": [],
         "build_dependencies": [],
         "features": []
@@ -1892,7 +1826,7 @@
           },
           {
             "name": "bytes",
-            "package_key": "bytes-1.12.1",
+            "package_key": "bytes-1.12.2",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -1932,7 +1866,7 @@
           },
           {
             "name": "mime",
-            "package_key": "mime-0.3.17",
+            "package_key": "mime-0.3.18",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -1988,7 +1922,7 @@
         "runtime_dependencies": [
           {
             "name": "bytes",
-            "package_key": "bytes-1.12.1",
+            "package_key": "bytes-1.12.2",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -1998,7 +1932,7 @@
           },
           {
             "name": "itoa",
-            "package_key": "itoa-1.0.18",
+            "package_key": "itoa-1.0.19",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -2017,7 +1951,7 @@
         "runtime_dependencies": [
           {
             "name": "bytes",
-            "package_key": "bytes-1.12.1",
+            "package_key": "bytes-1.12.2",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -2043,7 +1977,7 @@
         "runtime_dependencies": [
           {
             "name": "bytes",
-            "package_key": "bytes-1.12.1",
+            "package_key": "bytes-1.12.2",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -2083,7 +2017,7 @@
           },
           {
             "name": "pin_project_lite",
-            "package_key": "pin-project-lite-0.2.17",
+            "package_key": "pin-project-lite-0.2.18",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -2110,7 +2044,7 @@
         "build_dependencies": [],
         "features": []
       },
-      "hyper-1.12.0": {
+      "hyper-1.13.0": {
         "runtime_dependencies": [
           {
             "name": "atomic_waker",
@@ -2124,7 +2058,7 @@
           },
           {
             "name": "bytes",
-            "package_key": "bytes-1.12.1",
+            "package_key": "bytes-1.12.2",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -2174,7 +2108,7 @@
           },
           {
             "name": "itoa",
-            "package_key": "itoa-1.0.18",
+            "package_key": "itoa-1.0.19",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -2184,7 +2118,7 @@
           },
           {
             "name": "pin_project_lite",
-            "package_key": "pin-project-lite-0.2.17",
+            "package_key": "pin-project-lite-0.2.18",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -2194,7 +2128,7 @@
           },
           {
             "name": "smallvec",
-            "package_key": "smallvec-1.16.2",
+            "package_key": "smallvec-1.16.6",
             "kind": "normal",
             "features": [
               "const_generics",
@@ -2207,7 +2141,7 @@
           },
           {
             "name": "tokio",
-            "package_key": "tokio-1.53.2",
+            "package_key": "tokio-1.54.1",
             "kind": "normal",
             "features": [
               "sync"
@@ -2239,7 +2173,7 @@
         "runtime_dependencies": [
           {
             "name": "bytes",
-            "package_key": "bytes-1.12.1",
+            "package_key": "bytes-1.12.2",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -2279,7 +2213,7 @@
           },
           {
             "name": "hyper",
-            "package_key": "hyper-1.12.0",
+            "package_key": "hyper-1.13.0",
             "kind": "normal",
             "features": [
               "client"
@@ -2315,7 +2249,7 @@
           },
           {
             "name": "pin_project_lite",
-            "package_key": "pin-project-lite-0.2.17",
+            "package_key": "pin-project-lite-0.2.18",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -2325,7 +2259,7 @@
           },
           {
             "name": "tokio",
-            "package_key": "tokio-1.53.2",
+            "package_key": "tokio-1.54.1",
             "kind": "normal",
             "features": [
               "io-std",
@@ -2378,7 +2312,7 @@
           },
           {
             "name": "hyper",
-            "package_key": "hyper-1.12.0",
+            "package_key": "hyper-1.13.0",
             "kind": "normal",
             "features": [],
             "uses_default_features": false,
@@ -2401,7 +2335,7 @@
           },
           {
             "name": "log",
-            "package_key": "log-0.4.34",
+            "package_key": "log-0.4.35",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -2411,7 +2345,7 @@
           },
           {
             "name": "rustls",
-            "package_key": "rustls-0.23.45",
+            "package_key": "rustls-0.23.46",
             "kind": "normal",
             "features": [],
             "uses_default_features": false,
@@ -2421,7 +2355,7 @@
           },
           {
             "name": "rustls_native_certs",
-            "package_key": "rustls-native-certs-0.8.4",
+            "package_key": "rustls-native-certs-0.8.5",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -2431,7 +2365,7 @@
           },
           {
             "name": "tokio",
-            "package_key": "tokio-1.53.2",
+            "package_key": "tokio-1.54.1",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -2475,7 +2409,7 @@
         "runtime_dependencies": [
           {
             "name": "hyper",
-            "package_key": "hyper-1.12.0",
+            "package_key": "hyper-1.13.0",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -2498,7 +2432,7 @@
           },
           {
             "name": "pin_project_lite",
-            "package_key": "pin-project-lite-0.2.17",
+            "package_key": "pin-project-lite-0.2.18",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -2508,7 +2442,7 @@
           },
           {
             "name": "tokio",
-            "package_key": "tokio-1.53.2",
+            "package_key": "tokio-1.54.1",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -2534,7 +2468,7 @@
         "runtime_dependencies": [
           {
             "name": "bytes",
-            "package_key": "bytes-1.12.1",
+            "package_key": "bytes-1.12.2",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -2594,7 +2528,7 @@
           },
           {
             "name": "hyper",
-            "package_key": "hyper-1.12.0",
+            "package_key": "hyper-1.13.0",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -2604,7 +2538,7 @@
           },
           {
             "name": "libc",
-            "package_key": "libc-0.2.190",
+            "package_key": "libc-0.2.191",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -2614,7 +2548,7 @@
           },
           {
             "name": "pin_project_lite",
-            "package_key": "pin-project-lite-0.2.17",
+            "package_key": "pin-project-lite-0.2.18",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -2636,7 +2570,7 @@
           },
           {
             "name": "tokio",
-            "package_key": "tokio-1.53.2",
+            "package_key": "tokio-1.54.1",
             "kind": "normal",
             "features": [],
             "uses_default_features": false,
@@ -2685,7 +2619,7 @@
         "runtime_dependencies": [
           {
             "name": "equivalent",
-            "package_key": "equivalent-1.0.2",
+            "package_key": "equivalent-1.0.3",
             "kind": "normal",
             "features": [],
             "uses_default_features": false,
@@ -2695,7 +2629,7 @@
           },
           {
             "name": "hashbrown",
-            "package_key": "hashbrown-0.17.1",
+            "package_key": "hashbrown-0.17.2",
             "kind": "normal",
             "features": [],
             "uses_default_features": false,
@@ -2737,12 +2671,12 @@
         "build_dependencies": [],
         "features": []
       },
-      "inventory-0.3.24": {
+      "inventory-0.3.25": {
         "runtime_dependencies": [],
         "build_dependencies": [],
         "features": []
       },
-      "itoa-1.0.18": {
+      "itoa-1.0.19": {
         "runtime_dependencies": [],
         "build_dependencies": [],
         "features": []
@@ -2773,7 +2707,7 @@
           },
           {
             "name": "serde_json",
-            "package_key": "serde_json-1.0.151",
+            "package_key": "serde_json-1.0.154",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -2802,7 +2736,7 @@
         "runtime_dependencies": [
           {
             "name": "pest",
-            "package_key": "pest-2.9.2",
+            "package_key": "pest-2.9.7",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -2812,7 +2746,7 @@
           },
           {
             "name": "pest_derive",
-            "package_key": "pest_derive-2.9.2",
+            "package_key": "pest_derive-2.9.7",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -2822,7 +2756,7 @@
           },
           {
             "name": "regex",
-            "package_key": "regex-1.13.1",
+            "package_key": "regex-1.13.2",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -2832,7 +2766,7 @@
           },
           {
             "name": "serde_json",
-            "package_key": "serde_json-1.0.151",
+            "package_key": "serde_json-1.0.154",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -2870,7 +2804,7 @@
           },
           {
             "name": "serde_json",
-            "package_key": "serde_json-1.0.151",
+            "package_key": "serde_json-1.0.154",
             "kind": "normal",
             "features": [
               "alloc"
@@ -2941,7 +2875,7 @@
           },
           {
             "name": "serde_json",
-            "package_key": "serde_json-1.0.151",
+            "package_key": "serde_json-1.0.154",
             "kind": "normal",
             "features": [
               "alloc"
@@ -3038,7 +2972,7 @@
           },
           {
             "name": "bytes",
-            "package_key": "bytes-1.12.1",
+            "package_key": "bytes-1.12.2",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -3120,7 +3054,7 @@
           },
           {
             "name": "hyper",
-            "package_key": "hyper-1.12.0",
+            "package_key": "hyper-1.13.0",
             "kind": "normal",
             "features": [
               "client",
@@ -3214,7 +3148,7 @@
           },
           {
             "name": "rustls",
-            "package_key": "rustls-0.23.45",
+            "package_key": "rustls-0.23.46",
             "kind": "normal",
             "features": [],
             "uses_default_features": false,
@@ -3256,7 +3190,7 @@
           },
           {
             "name": "serde_json",
-            "package_key": "serde_json-1.0.151",
+            "package_key": "serde_json-1.0.154",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -3286,7 +3220,7 @@
           },
           {
             "name": "tokio",
-            "package_key": "tokio-1.53.2",
+            "package_key": "tokio-1.54.1",
             "kind": "normal",
             "features": [
               "signal",
@@ -3300,7 +3234,7 @@
           },
           {
             "name": "tokio_util",
-            "package_key": "tokio-util-0.7.19",
+            "package_key": "tokio-util-0.7.20",
             "kind": "normal",
             "features": [
               "codec",
@@ -3399,7 +3333,7 @@
           },
           {
             "name": "form_urlencoded",
-            "package_key": "form_urlencoded-1.2.2",
+            "package_key": "form_urlencoded-1.2.3",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -3471,7 +3405,7 @@
           },
           {
             "name": "serde_json",
-            "package_key": "serde_json-1.0.151",
+            "package_key": "serde_json-1.0.154",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -3532,7 +3466,7 @@
           },
           {
             "name": "serde_json",
-            "package_key": "serde_json-1.0.151",
+            "package_key": "serde_json-1.0.154",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -3560,7 +3494,7 @@
         "runtime_dependencies": [
           {
             "name": "ahash",
-            "package_key": "ahash-0.8.12",
+            "package_key": "ahash-0.8.15",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -3700,7 +3634,7 @@
           },
           {
             "name": "pin_project",
-            "package_key": "pin-project-1.1.13",
+            "package_key": "pin-project-1.2.0",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -3720,7 +3654,7 @@
           },
           {
             "name": "serde_json",
-            "package_key": "serde_json-1.0.151",
+            "package_key": "serde_json-1.0.154",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -3740,7 +3674,7 @@
           },
           {
             "name": "tokio",
-            "package_key": "tokio-1.53.2",
+            "package_key": "tokio-1.54.1",
             "kind": "normal",
             "features": [
               "time"
@@ -3752,7 +3686,7 @@
           },
           {
             "name": "tokio_util",
-            "package_key": "tokio-util-0.7.19",
+            "package_key": "tokio-util-0.7.20",
             "kind": "normal",
             "features": [
               "time"
@@ -3841,7 +3775,7 @@
           },
           {
             "name": "serde_json",
-            "package_key": "serde_json-1.0.151",
+            "package_key": "serde_json-1.0.154",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -3879,7 +3813,7 @@
           },
           {
             "name": "lava_core",
-            "package_key": "lava-core-0.2.2",
+            "package_key": "lava-core-0.2.5",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -3901,7 +3835,7 @@
           },
           {
             "name": "serde_json",
-            "package_key": "serde_json-1.0.151",
+            "package_key": "serde_json-1.0.154",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -4011,7 +3945,7 @@
           },
           {
             "name": "serde_json",
-            "package_key": "serde_json-1.0.151",
+            "package_key": "serde_json-1.0.154",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -4101,7 +4035,7 @@
           },
           {
             "name": "serde_json",
-            "package_key": "serde_json-1.0.151",
+            "package_key": "serde_json-1.0.154",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -4133,7 +4067,7 @@
         "build_dependencies": [],
         "features": []
       },
-      "lava-core-0.2.2": {
+      "lava-core-0.2.5": {
         "runtime_dependencies": [
           {
             "name": "indexmap",
@@ -4161,7 +4095,7 @@
           },
           {
             "name": "serde_json",
-            "package_key": "serde_json-1.0.151",
+            "package_key": "serde_json-1.0.154",
             "kind": "normal",
             "features": [
               "preserve_order"
@@ -4172,8 +4106,8 @@
             "tree": "target"
           },
           {
-            "name": "serde_yaml",
-            "package_key": "serde_yaml-0.9.34+deprecated",
+            "name": "serde_norway",
+            "package_key": "serde_norway-0.9.42",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -4253,7 +4187,7 @@
           },
           {
             "name": "serde_json",
-            "package_key": "serde_json-1.0.151",
+            "package_key": "serde_json-1.0.154",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -4325,7 +4259,7 @@
           },
           {
             "name": "serde_json",
-            "package_key": "serde_json-1.0.151",
+            "package_key": "serde_json-1.0.154",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -4415,7 +4349,7 @@
           },
           {
             "name": "serde_json",
-            "package_key": "serde_json-1.0.151",
+            "package_key": "serde_json-1.0.154",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -4437,11 +4371,11 @@
         "build_dependencies": [],
         "features": []
       },
-      "lava-operator-0.5.12": {
+      "lava-operator-0.5.13": {
         "runtime_dependencies": [
           {
             "name": "anyhow",
-            "package_key": "anyhow-1.0.104",
+            "package_key": "anyhow-1.0.105",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -4553,7 +4487,7 @@
           },
           {
             "name": "lava_viggy",
-            "package_key": "lava-viggy-0.1.6",
+            "package_key": "lava-viggy-0.1.7",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -4595,7 +4529,7 @@
           },
           {
             "name": "serde_json",
-            "package_key": "serde_json-1.0.151",
+            "package_key": "serde_json-1.0.154",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -4625,7 +4559,7 @@
           },
           {
             "name": "tokio",
-            "package_key": "tokio-1.53.2",
+            "package_key": "tokio-1.54.1",
             "kind": "normal",
             "features": [
               "macros",
@@ -4671,7 +4605,7 @@
         "runtime_dependencies": [
           {
             "name": "blake3",
-            "package_key": "blake3-1.8.7",
+            "package_key": "blake3-1.8.8",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -4749,7 +4683,7 @@
           },
           {
             "name": "serde_json",
-            "package_key": "serde_json-1.0.151",
+            "package_key": "serde_json-1.0.154",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -4829,7 +4763,7 @@
           },
           {
             "name": "serde_json",
-            "package_key": "serde_json-1.0.151",
+            "package_key": "serde_json-1.0.154",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -4929,7 +4863,7 @@
         "build_dependencies": [],
         "features": []
       },
-      "lava-viggy-0.1.6": {
+      "lava-viggy-0.1.7": {
         "runtime_dependencies": [
           {
             "name": "chrono",
@@ -4999,7 +4933,7 @@
           },
           {
             "name": "serde_json",
-            "package_key": "serde_json-1.0.151",
+            "package_key": "serde_json-1.0.154",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -5026,7 +4960,7 @@
         "build_dependencies": [],
         "features": []
       },
-      "libc-0.2.190": {
+      "libc-0.2.191": {
         "runtime_dependencies": [],
         "build_dependencies": [],
         "features": [
@@ -5053,7 +4987,7 @@
           "default"
         ]
       },
-      "log-0.4.34": {
+      "log-0.4.35": {
         "runtime_dependencies": [],
         "build_dependencies": [],
         "features": [
@@ -5061,11 +4995,11 @@
           "std"
         ]
       },
-      "magma-config-0.1.34": {
+      "magma-config-0.1.48": {
         "runtime_dependencies": [
           {
             "name": "magma_types",
-            "package_key": "magma-types-0.1.34",
+            "package_key": "magma-types-0.1.48",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -5087,7 +5021,7 @@
           },
           {
             "name": "serde_json",
-            "package_key": "serde_json-1.0.151",
+            "package_key": "serde_json-1.0.154",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -5185,7 +5119,7 @@
           },
           {
             "name": "magma_config",
-            "package_key": "magma-config-0.1.34",
+            "package_key": "magma-config-0.1.48",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -5207,7 +5141,7 @@
           },
           {
             "name": "serde_json",
-            "package_key": "serde_json-1.0.151",
+            "package_key": "serde_json-1.0.154",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -5229,7 +5163,7 @@
         "build_dependencies": [],
         "features": []
       },
-      "magma-types-0.1.34": {
+      "magma-types-0.1.48": {
         "runtime_dependencies": [
           {
             "name": "chrono",
@@ -5245,7 +5179,7 @@
           },
           {
             "name": "gen_platform",
-            "package_key": "gen-platform-0.1.51",
+            "package_key": "gen-platform-0.1.59",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -5255,7 +5189,7 @@
           },
           {
             "name": "gen_types",
-            "package_key": "gen-types-0.1.51",
+            "package_key": "gen-types-0.1.59",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -5289,7 +5223,7 @@
           },
           {
             "name": "serde_json",
-            "package_key": "serde_json-1.0.151",
+            "package_key": "serde_json-1.0.154",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -5309,7 +5243,7 @@
           },
           {
             "name": "uuid",
-            "package_key": "uuid-1.27.0",
+            "package_key": "uuid-1.29.3",
             "kind": "normal",
             "features": [
               "serde",
@@ -5328,7 +5262,7 @@
         "runtime_dependencies": [
           {
             "name": "regex_automata",
-            "package_key": "regex-automata-0.4.18",
+            "package_key": "regex-automata-0.4.19",
             "kind": "normal",
             "features": [
               "dfa-build",
@@ -5353,16 +5287,16 @@
           "std"
         ]
       },
-      "mime-0.3.17": {
+      "mime-0.3.18": {
         "runtime_dependencies": [],
         "build_dependencies": [],
         "features": []
       },
-      "mio-1.2.4": {
+      "mio-1.2.5": {
         "runtime_dependencies": [
           {
             "name": "libc",
-            "package_key": "libc-0.2.190",
+            "package_key": "libc-0.2.191",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -5480,7 +5414,7 @@
           },
           {
             "name": "libc",
-            "package_key": "libc-0.2.190",
+            "package_key": "libc-0.2.191",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -5490,7 +5424,7 @@
           },
           {
             "name": "smallvec",
-            "package_key": "smallvec-1.16.2",
+            "package_key": "smallvec-1.16.6",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -5531,7 +5465,7 @@
           "std"
         ]
       },
-      "pest-2.9.2": {
+      "pest-2.9.7": {
         "runtime_dependencies": [
           {
             "name": "memchr",
@@ -5544,8 +5478,18 @@
             "tree": "target"
           },
           {
+            "name": "pest_stack_guard",
+            "package_key": "pest_stack_guard-1.0.1",
+            "kind": "normal",
+            "features": [],
+            "uses_default_features": true,
+            "optional": true,
+            "target": null,
+            "tree": "target"
+          },
+          {
             "name": "ucd_trie",
-            "package_key": "ucd-trie-0.1.7",
+            "package_key": "ucd-trie-0.1.8",
             "kind": "normal",
             "features": [],
             "uses_default_features": false,
@@ -5561,11 +5505,11 @@
           "std"
         ]
       },
-      "pest_derive-2.9.2": {
+      "pest_derive-2.9.7": {
         "runtime_dependencies": [
           {
             "name": "pest",
-            "package_key": "pest-2.9.2",
+            "package_key": "pest-2.9.7",
             "kind": "normal",
             "features": [],
             "uses_default_features": false,
@@ -5575,7 +5519,7 @@
           },
           {
             "name": "pest_generator",
-            "package_key": "pest_generator-2.9.2",
+            "package_key": "pest_generator-2.9.7",
             "kind": "normal",
             "features": [],
             "uses_default_features": false,
@@ -5590,11 +5534,11 @@
           "std"
         ]
       },
-      "pest_generator-2.9.2": {
+      "pest_generator-2.9.7": {
         "runtime_dependencies": [
           {
             "name": "pest",
-            "package_key": "pest-2.9.2",
+            "package_key": "pest-2.9.7",
             "kind": "normal",
             "features": [],
             "uses_default_features": false,
@@ -5604,7 +5548,7 @@
           },
           {
             "name": "pest_meta",
-            "package_key": "pest_meta-2.9.2",
+            "package_key": "pest_meta-2.9.7",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -5634,7 +5578,7 @@
           },
           {
             "name": "syn",
-            "package_key": "syn-2.0.119",
+            "package_key": "syn-3.0.10",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -5648,11 +5592,11 @@
           "std"
         ]
       },
-      "pest_meta-2.9.2": {
+      "pest_meta-2.9.7": {
         "runtime_dependencies": [
           {
             "name": "pest",
-            "package_key": "pest-2.9.2",
+            "package_key": "pest-2.9.7",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -5666,11 +5610,11 @@
           "default"
         ]
       },
-      "pin-project-1.1.13": {
+      "pin-project-1.2.0": {
         "runtime_dependencies": [
           {
             "name": "pin_project_internal",
-            "package_key": "pin-project-internal-1.1.13",
+            "package_key": "pin-project-internal-1.2.0",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -5682,7 +5626,7 @@
         "build_dependencies": [],
         "features": []
       },
-      "pin-project-internal-1.1.13": {
+      "pin-project-internal-1.2.0": {
         "runtime_dependencies": [
           {
             "name": "proc_macro2",
@@ -5706,7 +5650,7 @@
           },
           {
             "name": "syn",
-            "package_key": "syn-2.0.119",
+            "package_key": "syn-3.0.10",
             "kind": "normal",
             "features": [
               "clone-impls",
@@ -5725,7 +5669,7 @@
         "build_dependencies": [],
         "features": []
       },
-      "pin-project-lite-0.2.17": {
+      "pin-project-lite-0.2.18": {
         "runtime_dependencies": [],
         "build_dependencies": [],
         "features": []
@@ -5765,7 +5709,7 @@
         "runtime_dependencies": [
           {
             "name": "zerocopy",
-            "package_key": "zerocopy-0.8.60",
+            "package_key": "zerocopy-0.8.66",
             "kind": "normal",
             "features": [
               "simd"
@@ -5786,7 +5730,7 @@
         "runtime_dependencies": [
           {
             "name": "unicode_ident",
-            "package_key": "unicode-ident-1.0.26",
+            "package_key": "unicode-ident-1.0.27",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -5824,7 +5768,7 @@
         "runtime_dependencies": [
           {
             "name": "libc",
-            "package_key": "libc-0.2.190",
+            "package_key": "libc-0.2.191",
             "kind": "normal",
             "features": [],
             "uses_default_features": false,
@@ -5914,7 +5858,7 @@
           "std"
         ]
       },
-      "regex-1.13.1": {
+      "regex-1.13.2": {
         "runtime_dependencies": [
           {
             "name": "aho_corasick",
@@ -5938,7 +5882,7 @@
           },
           {
             "name": "regex_automata",
-            "package_key": "regex-automata-0.4.18",
+            "package_key": "regex-automata-0.4.19",
             "kind": "normal",
             "features": [
               "alloc",
@@ -5953,7 +5897,7 @@
           },
           {
             "name": "regex_syntax",
-            "package_key": "regex-syntax-0.8.11",
+            "package_key": "regex-syntax-0.8.12",
             "kind": "normal",
             "features": [],
             "uses_default_features": false,
@@ -5983,7 +5927,7 @@
           "unicode-segment"
         ]
       },
-      "regex-automata-0.4.18": {
+      "regex-automata-0.4.19": {
         "runtime_dependencies": [
           {
             "name": "aho_corasick",
@@ -6007,7 +5951,7 @@
           },
           {
             "name": "regex_syntax",
-            "package_key": "regex-syntax-0.8.11",
+            "package_key": "regex-syntax-0.8.12",
             "kind": "normal",
             "features": [],
             "uses_default_features": false,
@@ -6044,7 +5988,7 @@
           "unicode-word-boundary"
         ]
       },
-      "regex-syntax-0.8.11": {
+      "regex-syntax-0.8.12": {
         "runtime_dependencies": [],
         "build_dependencies": [],
         "features": [
@@ -6076,11 +6020,11 @@
         "build_dependencies": [],
         "features": []
       },
-      "rustls-0.23.45": {
+      "rustls-0.23.46": {
         "runtime_dependencies": [
           {
             "name": "log",
-            "package_key": "log-0.4.34",
+            "package_key": "log-0.4.35",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -6113,7 +6057,7 @@
           },
           {
             "name": "pki_types",
-            "package_key": "rustls-pki-types-1.15.1",
+            "package_key": "rustls-pki-types-1.16.0",
             "kind": "normal",
             "features": [
               "alloc"
@@ -6125,7 +6069,7 @@
           },
           {
             "name": "webpki",
-            "package_key": "rustls-webpki-0.103.15",
+            "package_key": "rustls-webpki-0.103.17",
             "kind": "normal",
             "features": [
               "alloc"
@@ -6147,7 +6091,7 @@
           },
           {
             "name": "zeroize",
-            "package_key": "zeroize-1.9.1",
+            "package_key": "zeroize-1.9.2",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -6169,7 +6113,7 @@
         "runtime_dependencies": [
           {
             "name": "pki_types",
-            "package_key": "rustls-pki-types-1.15.1",
+            "package_key": "rustls-pki-types-1.16.0",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -6184,11 +6128,11 @@
           "std"
         ]
       },
-      "rustls-pki-types-1.15.1": {
+      "rustls-pki-types-1.16.0": {
         "runtime_dependencies": [
           {
             "name": "zeroize",
-            "package_key": "zeroize-1.9.1",
+            "package_key": "zeroize-1.9.2",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -6204,7 +6148,7 @@
           "std"
         ]
       },
-      "rustls-webpki-0.103.15": {
+      "rustls-webpki-0.103.17": {
         "runtime_dependencies": [
           {
             "name": "ring",
@@ -6218,7 +6162,7 @@
           },
           {
             "name": "pki_types",
-            "package_key": "rustls-pki-types-1.15.1",
+            "package_key": "rustls-pki-types-1.16.0",
             "kind": "normal",
             "features": [],
             "uses_default_features": false,
@@ -6243,6 +6187,11 @@
           "ring",
           "std"
         ]
+      },
+      "rustversion-1.0.23": {
+        "runtime_dependencies": [],
+        "build_dependencies": [],
+        "features": []
       },
       "ryu-1.0.23": {
         "runtime_dependencies": [],
@@ -6285,7 +6234,7 @@
           },
           {
             "name": "serde_json",
-            "package_key": "serde_json-1.0.151",
+            "package_key": "serde_json-1.0.154",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -6358,7 +6307,7 @@
         "runtime_dependencies": [
           {
             "name": "zeroize",
-            "package_key": "zeroize-1.9.1",
+            "package_key": "zeroize-1.9.2",
             "kind": "normal",
             "features": [
               "alloc"
@@ -6477,7 +6426,7 @@
           },
           {
             "name": "syn",
-            "package_key": "syn-3.0.6",
+            "package_key": "syn-3.0.10",
             "kind": "normal",
             "features": [
               "clone-impls",
@@ -6538,21 +6487,31 @@
         "build_dependencies": [],
         "features": []
       },
-      "serde_json-1.0.151": {
+      "serde_json-1.0.154": {
         "runtime_dependencies": [
+          {
+            "name": "foldhash",
+            "package_key": "foldhash-0.2.0",
+            "kind": "normal",
+            "features": [],
+            "uses_default_features": false,
+            "optional": true,
+            "target": null,
+            "tree": "target"
+          },
           {
             "name": "indexmap",
             "package_key": "indexmap-2.14.2",
             "kind": "normal",
             "features": [],
-            "uses_default_features": true,
+            "uses_default_features": false,
             "optional": true,
             "target": null,
             "tree": "target"
           },
           {
             "name": "itoa",
-            "package_key": "itoa-1.0.18",
+            "package_key": "itoa-1.0.19",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -6600,6 +6559,62 @@
           "std"
         ]
       },
+      "serde_norway-0.9.42": {
+        "runtime_dependencies": [
+          {
+            "name": "indexmap",
+            "package_key": "indexmap-2.14.2",
+            "kind": "normal",
+            "features": [],
+            "uses_default_features": true,
+            "optional": false,
+            "target": null,
+            "tree": "target"
+          },
+          {
+            "name": "itoa",
+            "package_key": "itoa-1.0.19",
+            "kind": "normal",
+            "features": [],
+            "uses_default_features": true,
+            "optional": false,
+            "target": null,
+            "tree": "target"
+          },
+          {
+            "name": "ryu",
+            "package_key": "ryu-1.0.23",
+            "kind": "normal",
+            "features": [],
+            "uses_default_features": true,
+            "optional": false,
+            "target": null,
+            "tree": "target"
+          },
+          {
+            "name": "serde",
+            "package_key": "serde-1.0.229",
+            "kind": "normal",
+            "features": [],
+            "uses_default_features": true,
+            "optional": false,
+            "target": null,
+            "tree": "target"
+          },
+          {
+            "name": "unsafe_libyaml_norway",
+            "package_key": "unsafe-libyaml-norway-0.2.15",
+            "kind": "normal",
+            "features": [],
+            "uses_default_features": true,
+            "optional": false,
+            "target": null,
+            "tree": "target"
+          }
+        ],
+        "build_dependencies": [],
+        "features": []
+      },
       "serde_yaml-0.9.34+deprecated": {
         "runtime_dependencies": [
           {
@@ -6614,7 +6629,7 @@
           },
           {
             "name": "itoa",
-            "package_key": "itoa-1.0.18",
+            "package_key": "itoa-1.0.19",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -6761,7 +6776,7 @@
         "runtime_dependencies": [
           {
             "name": "errno",
-            "package_key": "errno-0.3.14",
+            "package_key": "errno-0.3.15",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -6771,7 +6786,7 @@
           },
           {
             "name": "libc",
-            "package_key": "libc-0.2.190",
+            "package_key": "libc-0.2.191",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -6799,7 +6814,7 @@
           "std"
         ]
       },
-      "smallvec-1.16.2": {
+      "smallvec-1.16.6": {
         "runtime_dependencies": [],
         "build_dependencies": [],
         "features": [
@@ -6811,7 +6826,7 @@
         "runtime_dependencies": [
           {
             "name": "libc",
-            "package_key": "libc-0.2.190",
+            "package_key": "libc-0.2.191",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -6880,7 +6895,7 @@
           },
           {
             "name": "unicode_ident",
-            "package_key": "unicode-ident-1.0.26",
+            "package_key": "unicode-ident-1.0.27",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -6902,7 +6917,7 @@
           "visit-mut"
         ]
       },
-      "syn-3.0.6": {
+      "syn-3.0.10": {
         "runtime_dependencies": [
           {
             "name": "proc_macro2",
@@ -6926,7 +6941,7 @@
           },
           {
             "name": "unicode_ident",
-            "package_key": "unicode-ident-1.0.26",
+            "package_key": "unicode-ident-1.0.27",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -7049,7 +7064,7 @@
           },
           {
             "name": "syn",
-            "package_key": "syn-3.0.6",
+            "package_key": "syn-3.0.10",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -7077,11 +7092,11 @@
         "build_dependencies": [],
         "features": []
       },
-      "tokio-1.53.2": {
+      "tokio-1.54.1": {
         "runtime_dependencies": [
           {
             "name": "bytes",
-            "package_key": "bytes-1.12.1",
+            "package_key": "bytes-1.12.2",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -7091,7 +7106,7 @@
           },
           {
             "name": "libc",
-            "package_key": "libc-0.2.190",
+            "package_key": "libc-0.2.191",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -7101,7 +7116,7 @@
           },
           {
             "name": "libc",
-            "package_key": "libc-0.2.190",
+            "package_key": "libc-0.2.191",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -7111,7 +7126,7 @@
           },
           {
             "name": "libc",
-            "package_key": "libc-0.2.190",
+            "package_key": "libc-0.2.191",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -7121,7 +7136,7 @@
           },
           {
             "name": "mio",
-            "package_key": "mio-1.2.4",
+            "package_key": "mio-1.2.5",
             "kind": "normal",
             "features": [],
             "uses_default_features": false,
@@ -7131,7 +7146,7 @@
           },
           {
             "name": "mio",
-            "package_key": "mio-1.2.4",
+            "package_key": "mio-1.2.5",
             "kind": "normal",
             "features": [
               "os-ext",
@@ -7144,7 +7159,7 @@
           },
           {
             "name": "pin_project_lite",
-            "package_key": "pin-project-lite-0.2.17",
+            "package_key": "pin-project-lite-0.2.18",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -7171,7 +7186,7 @@
             ],
             "uses_default_features": true,
             "optional": true,
-            "target": "cfg(any(not(target_family = \"wasm\"), all(target_os = \"wasi\", not(target_env = \"p1\"))))",
+            "target": "cfg(any(not(target_family = \"wasm\"), target_os = \"emscripten\", all(target_os = \"wasi\", not(target_env = \"p1\"))))",
             "tree": "target"
           },
           {
@@ -7230,7 +7245,7 @@
           },
           {
             "name": "syn",
-            "package_key": "syn-3.0.6",
+            "package_key": "syn-3.0.10",
             "kind": "normal",
             "features": [
               "full"
@@ -7248,7 +7263,7 @@
         "runtime_dependencies": [
           {
             "name": "rustls",
-            "package_key": "rustls-0.23.45",
+            "package_key": "rustls-0.23.46",
             "kind": "normal",
             "features": [
               "std"
@@ -7260,7 +7275,7 @@
           },
           {
             "name": "tokio",
-            "package_key": "tokio-1.53.2",
+            "package_key": "tokio-1.54.1",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -7275,11 +7290,11 @@
           "tls12"
         ]
       },
-      "tokio-util-0.7.19": {
+      "tokio-util-0.7.20": {
         "runtime_dependencies": [
           {
             "name": "bytes",
-            "package_key": "bytes-1.12.1",
+            "package_key": "bytes-1.12.2",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -7309,7 +7324,7 @@
           },
           {
             "name": "libc",
-            "package_key": "libc-0.2.190",
+            "package_key": "libc-0.2.191",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -7319,7 +7334,7 @@
           },
           {
             "name": "pin_project_lite",
-            "package_key": "pin-project-lite-0.2.17",
+            "package_key": "pin-project-lite-0.2.18",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -7339,7 +7354,7 @@
           },
           {
             "name": "tokio",
-            "package_key": "tokio-1.53.2",
+            "package_key": "tokio-1.54.1",
             "kind": "normal",
             "features": [
               "sync"
@@ -7386,7 +7401,7 @@
           },
           {
             "name": "pin_project_lite",
-            "package_key": "pin-project-lite-0.2.17",
+            "package_key": "pin-project-lite-0.2.18",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -7406,7 +7421,7 @@
           },
           {
             "name": "tokio",
-            "package_key": "tokio-1.53.2",
+            "package_key": "tokio-1.54.1",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -7416,7 +7431,7 @@
           },
           {
             "name": "tokio_util",
-            "package_key": "tokio-util-0.7.19",
+            "package_key": "tokio-util-0.7.20",
             "kind": "normal",
             "features": [],
             "uses_default_features": false,
@@ -7495,7 +7510,7 @@
           },
           {
             "name": "bytes",
-            "package_key": "bytes-1.12.1",
+            "package_key": "bytes-1.12.2",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -7525,7 +7540,7 @@
           },
           {
             "name": "mime",
-            "package_key": "mime-0.3.17",
+            "package_key": "mime-0.3.18",
             "kind": "normal",
             "features": [],
             "uses_default_features": false,
@@ -7535,7 +7550,7 @@
           },
           {
             "name": "pin_project_lite",
-            "package_key": "pin-project-lite-0.2.17",
+            "package_key": "pin-project-lite-0.2.18",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -7600,7 +7615,7 @@
         "runtime_dependencies": [
           {
             "name": "log",
-            "package_key": "log-0.4.34",
+            "package_key": "log-0.4.35",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -7610,7 +7625,7 @@
           },
           {
             "name": "pin_project_lite",
-            "package_key": "pin-project-lite-0.2.17",
+            "package_key": "pin-project-lite-0.2.18",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -7716,7 +7731,7 @@
         "runtime_dependencies": [
           {
             "name": "log",
-            "package_key": "log-0.4.34",
+            "package_key": "log-0.4.35",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -7785,7 +7800,7 @@
           },
           {
             "name": "regex_automata",
-            "package_key": "regex-automata-0.4.18",
+            "package_key": "regex-automata-0.4.19",
             "kind": "normal",
             "features": [
               "std"
@@ -7807,7 +7822,7 @@
           },
           {
             "name": "smallvec",
-            "package_key": "smallvec-1.16.2",
+            "package_key": "smallvec-1.16.6",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -7888,14 +7903,14 @@
         "build_dependencies": [],
         "features": []
       },
-      "ucd-trie-0.1.7": {
+      "ucd-trie-0.1.8": {
         "runtime_dependencies": [],
         "build_dependencies": [],
         "features": [
           "std"
         ]
       },
-      "unicode-ident-1.0.26": {
+      "unicode-ident-1.0.27": {
         "runtime_dependencies": [],
         "build_dependencies": [],
         "features": []
@@ -7905,12 +7920,17 @@
         "build_dependencies": [],
         "features": []
       },
+      "unsafe-libyaml-norway-0.2.15": {
+        "runtime_dependencies": [],
+        "build_dependencies": [],
+        "features": []
+      },
       "untrusted-0.9.0": {
         "runtime_dependencies": [],
         "build_dependencies": [],
         "features": []
       },
-      "uuid-1.27.0": {
+      "uuid-1.29.3": {
         "runtime_dependencies": [
           {
             "name": "getrandom",
@@ -7919,7 +7939,7 @@
             "features": [],
             "uses_default_features": true,
             "optional": true,
-            "target": "cfg(not(all(target_arch = \"wasm32\", any(target_os = \"unknown\", target_os = \"none\"))))",
+            "target": "cfg(not(all(target_family = \"wasm\", any(target_os = \"unknown\", target_os = \"none\"))))",
             "tree": "target"
           },
           {
@@ -7963,14 +7983,14 @@
         "build_dependencies": [],
         "features": []
       },
-      "zerocopy-0.8.60": {
+      "zerocopy-0.8.66": {
         "runtime_dependencies": [],
         "build_dependencies": [],
         "features": [
           "simd"
         ]
       },
-      "zeroize-1.9.1": {
+      "zeroize-1.9.2": {
         "runtime_dependencies": [],
         "build_dependencies": [],
         "features": [
@@ -7987,11 +8007,30 @@
     "targets": {
       "aarch64-apple-darwin": {
         "overrides": {
-          "blake3-1.8.7": {
+          "ar_archive_writer-0.5.5": {
+            "runtime_dependencies": [
+              {
+                "name": "object",
+                "package_key": "object-0.39.1",
+                "kind": "normal",
+                "features": [
+                  "read",
+                  "std"
+                ],
+                "uses_default_features": false,
+                "optional": false,
+                "target": null,
+                "tree": "target"
+              }
+            ],
+            "build_dependencies": [],
+            "features": []
+          },
+          "blake3-1.8.8": {
             "runtime_dependencies": [
               {
                 "name": "arrayvec",
-                "package_key": "arrayvec-0.7.8",
+                "package_key": "arrayvec-0.7.9",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": false,
@@ -8011,7 +8050,7 @@
               },
               {
                 "name": "constant_time_eq",
-                "package_key": "constant_time_eq-0.4.2",
+                "package_key": "constant_time_eq-0.6.2",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": false,
@@ -8023,7 +8062,7 @@
             "build_dependencies": [
               {
                 "name": "cc",
-                "package_key": "cc-1.6.0",
+                "package_key": "cc-1.12.0",
                 "kind": "build",
                 "features": [],
                 "uses_default_features": true,
@@ -8051,7 +8090,7 @@
               },
               {
                 "name": "libc",
-                "package_key": "libc-0.2.190",
+                "package_key": "libc-0.2.191",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": true,
@@ -8078,7 +8117,7 @@
             "runtime_dependencies": [
               {
                 "name": "libc",
-                "package_key": "libc-0.2.190",
+                "package_key": "libc-0.2.191",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": false,
@@ -8088,7 +8127,7 @@
               },
               {
                 "name": "libc",
-                "package_key": "libc-0.2.190",
+                "package_key": "libc-0.2.191",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": false,
@@ -8098,7 +8137,7 @@
               },
               {
                 "name": "libc",
-                "package_key": "libc-0.2.190",
+                "package_key": "libc-0.2.191",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": false,
@@ -8108,7 +8147,7 @@
               },
               {
                 "name": "libc",
-                "package_key": "libc-0.2.190",
+                "package_key": "libc-0.2.191",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": false,
@@ -8154,7 +8193,7 @@
               },
               {
                 "name": "zeroize",
-                "package_key": "zeroize-1.9.1",
+                "package_key": "zeroize-1.9.2",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": false,
@@ -8200,6 +8239,184 @@
               "fallback"
             ]
           },
+          "object-0.39.1": {
+            "runtime_dependencies": [
+              {
+                "name": "memchr",
+                "package_key": "memchr-2.8.3",
+                "kind": "normal",
+                "features": [],
+                "uses_default_features": false,
+                "optional": false,
+                "target": null,
+                "tree": "target"
+              }
+            ],
+            "build_dependencies": [],
+            "features": [
+              "archive",
+              "coff",
+              "elf",
+              "macho",
+              "pe",
+              "read",
+              "read_core",
+              "std",
+              "xcoff"
+            ]
+          },
+          "pest_stack_guard-1.0.1": {
+            "runtime_dependencies": [
+              {
+                "name": "psm",
+                "package_key": "psm-0.1.32",
+                "kind": "normal",
+                "features": [],
+                "uses_default_features": true,
+                "optional": false,
+                "target": "aarch64-apple-darwin",
+                "tree": "target"
+              },
+              {
+                "name": "psm",
+                "package_key": "psm-0.1.32",
+                "kind": "normal",
+                "features": [],
+                "uses_default_features": true,
+                "optional": false,
+                "target": "aarch64-pc-windows-msvc",
+                "tree": "target"
+              },
+              {
+                "name": "psm",
+                "package_key": "psm-0.1.32",
+                "kind": "normal",
+                "features": [],
+                "uses_default_features": true,
+                "optional": false,
+                "target": "aarch64-unknown-linux-gnu",
+                "tree": "target"
+              },
+              {
+                "name": "psm",
+                "package_key": "psm-0.1.32",
+                "kind": "normal",
+                "features": [],
+                "uses_default_features": true,
+                "optional": false,
+                "target": "x86_64-apple-darwin",
+                "tree": "target"
+              },
+              {
+                "name": "psm",
+                "package_key": "psm-0.1.32",
+                "kind": "normal",
+                "features": [],
+                "uses_default_features": true,
+                "optional": false,
+                "target": "x86_64-pc-windows-msvc",
+                "tree": "target"
+              },
+              {
+                "name": "psm",
+                "package_key": "psm-0.1.32",
+                "kind": "normal",
+                "features": [],
+                "uses_default_features": true,
+                "optional": false,
+                "target": "x86_64-unknown-linux-gnu",
+                "tree": "target"
+              },
+              {
+                "name": "stacker",
+                "package_key": "stacker-0.1.25",
+                "kind": "normal",
+                "features": [],
+                "uses_default_features": true,
+                "optional": false,
+                "target": "aarch64-apple-darwin",
+                "tree": "target"
+              },
+              {
+                "name": "stacker",
+                "package_key": "stacker-0.1.25",
+                "kind": "normal",
+                "features": [],
+                "uses_default_features": true,
+                "optional": false,
+                "target": "aarch64-pc-windows-msvc",
+                "tree": "target"
+              },
+              {
+                "name": "stacker",
+                "package_key": "stacker-0.1.25",
+                "kind": "normal",
+                "features": [],
+                "uses_default_features": true,
+                "optional": false,
+                "target": "aarch64-unknown-linux-gnu",
+                "tree": "target"
+              },
+              {
+                "name": "stacker",
+                "package_key": "stacker-0.1.25",
+                "kind": "normal",
+                "features": [],
+                "uses_default_features": true,
+                "optional": false,
+                "target": "x86_64-apple-darwin",
+                "tree": "target"
+              },
+              {
+                "name": "stacker",
+                "package_key": "stacker-0.1.25",
+                "kind": "normal",
+                "features": [],
+                "uses_default_features": true,
+                "optional": false,
+                "target": "x86_64-pc-windows-msvc",
+                "tree": "target"
+              },
+              {
+                "name": "stacker",
+                "package_key": "stacker-0.1.25",
+                "kind": "normal",
+                "features": [],
+                "uses_default_features": true,
+                "optional": false,
+                "target": "x86_64-unknown-linux-gnu",
+                "tree": "target"
+              }
+            ],
+            "build_dependencies": [],
+            "features": []
+          },
+          "psm-0.1.32": {
+            "runtime_dependencies": [],
+            "build_dependencies": [
+              {
+                "name": "ar_archive_writer",
+                "package_key": "ar_archive_writer-0.5.5",
+                "kind": "build",
+                "features": [],
+                "uses_default_features": true,
+                "optional": false,
+                "target": null,
+                "tree": "host"
+              },
+              {
+                "name": "cc",
+                "package_key": "cc-1.12.0",
+                "kind": "build",
+                "features": [],
+                "uses_default_features": true,
+                "optional": false,
+                "target": null,
+                "tree": "host"
+              }
+            ],
+            "features": []
+          },
           "ring-0.17.14": {
             "runtime_dependencies": [
               {
@@ -8224,7 +8441,7 @@
               },
               {
                 "name": "libc",
-                "package_key": "libc-0.2.190",
+                "package_key": "libc-0.2.191",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": false,
@@ -8234,7 +8451,7 @@
               },
               {
                 "name": "libc",
-                "package_key": "libc-0.2.190",
+                "package_key": "libc-0.2.191",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": false,
@@ -8256,7 +8473,7 @@
             "build_dependencies": [
               {
                 "name": "cc",
-                "package_key": "cc-1.6.0",
+                "package_key": "cc-1.12.0",
                 "kind": "build",
                 "features": [],
                 "uses_default_features": false,
@@ -8271,11 +8488,11 @@
               "dev_urandom_fallback"
             ]
           },
-          "rustls-native-certs-0.8.4": {
+          "rustls-native-certs-0.8.5": {
             "runtime_dependencies": [
               {
                 "name": "pki_types",
-                "package_key": "rustls-pki-types-1.15.1",
+                "package_key": "rustls-pki-types-1.16.0",
                 "kind": "normal",
                 "features": [
                   "std"
@@ -8333,7 +8550,7 @@
               },
               {
                 "name": "libc",
-                "package_key": "libc-0.2.190",
+                "package_key": "libc-0.2.191",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": true,
@@ -8374,7 +8591,7 @@
               },
               {
                 "name": "libc",
-                "package_key": "libc-0.2.190",
+                "package_key": "libc-0.2.191",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": true,
@@ -8385,16 +8602,82 @@
             ],
             "build_dependencies": [],
             "features": []
+          },
+          "stacker-0.1.25": {
+            "runtime_dependencies": [
+              {
+                "name": "cfg_if",
+                "package_key": "cfg-if-1.0.5",
+                "kind": "normal",
+                "features": [],
+                "uses_default_features": true,
+                "optional": false,
+                "target": null,
+                "tree": "target"
+              },
+              {
+                "name": "libc",
+                "package_key": "libc-0.2.191",
+                "kind": "normal",
+                "features": [],
+                "uses_default_features": true,
+                "optional": false,
+                "target": null,
+                "tree": "target"
+              },
+              {
+                "name": "psm",
+                "package_key": "psm-0.1.32",
+                "kind": "normal",
+                "features": [],
+                "uses_default_features": true,
+                "optional": false,
+                "target": null,
+                "tree": "target"
+              }
+            ],
+            "build_dependencies": [
+              {
+                "name": "cc",
+                "package_key": "cc-1.12.0",
+                "kind": "build",
+                "features": [],
+                "uses_default_features": true,
+                "optional": false,
+                "target": null,
+                "tree": "host"
+              }
+            ],
+            "features": []
           }
         }
       },
       "aarch64-unknown-linux-gnu": {
         "overrides": {
-          "blake3-1.8.7": {
+          "ar_archive_writer-0.5.5": {
+            "runtime_dependencies": [
+              {
+                "name": "object",
+                "package_key": "object-0.39.1",
+                "kind": "normal",
+                "features": [
+                  "read",
+                  "std"
+                ],
+                "uses_default_features": false,
+                "optional": false,
+                "target": null,
+                "tree": "target"
+              }
+            ],
+            "build_dependencies": [],
+            "features": []
+          },
+          "blake3-1.8.8": {
             "runtime_dependencies": [
               {
                 "name": "arrayvec",
-                "package_key": "arrayvec-0.7.8",
+                "package_key": "arrayvec-0.7.9",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": false,
@@ -8414,7 +8697,7 @@
               },
               {
                 "name": "constant_time_eq",
-                "package_key": "constant_time_eq-0.4.2",
+                "package_key": "constant_time_eq-0.6.2",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": false,
@@ -8426,7 +8709,7 @@
             "build_dependencies": [
               {
                 "name": "cc",
-                "package_key": "cc-1.6.0",
+                "package_key": "cc-1.12.0",
                 "kind": "build",
                 "features": [],
                 "uses_default_features": true,
@@ -8444,7 +8727,7 @@
             "runtime_dependencies": [
               {
                 "name": "libc",
-                "package_key": "libc-0.2.190",
+                "package_key": "libc-0.2.191",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": false,
@@ -8454,7 +8737,7 @@
               },
               {
                 "name": "libc",
-                "package_key": "libc-0.2.190",
+                "package_key": "libc-0.2.191",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": false,
@@ -8464,7 +8747,7 @@
               },
               {
                 "name": "libc",
-                "package_key": "libc-0.2.190",
+                "package_key": "libc-0.2.191",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": false,
@@ -8474,7 +8757,7 @@
               },
               {
                 "name": "libc",
-                "package_key": "libc-0.2.190",
+                "package_key": "libc-0.2.191",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": false,
@@ -8520,7 +8803,7 @@
               },
               {
                 "name": "zeroize",
-                "package_key": "zeroize-1.9.1",
+                "package_key": "zeroize-1.9.2",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": false,
@@ -8555,9 +8838,187 @@
               "fallback"
             ]
           },
-          "openssl-probe-0.2.1": {
+          "object-0.39.1": {
+            "runtime_dependencies": [
+              {
+                "name": "memchr",
+                "package_key": "memchr-2.8.3",
+                "kind": "normal",
+                "features": [],
+                "uses_default_features": false,
+                "optional": false,
+                "target": null,
+                "tree": "target"
+              }
+            ],
+            "build_dependencies": [],
+            "features": [
+              "archive",
+              "coff",
+              "elf",
+              "macho",
+              "pe",
+              "read",
+              "read_core",
+              "std",
+              "xcoff"
+            ]
+          },
+          "openssl-probe-0.2.2": {
             "runtime_dependencies": [],
             "build_dependencies": [],
+            "features": []
+          },
+          "pest_stack_guard-1.0.1": {
+            "runtime_dependencies": [
+              {
+                "name": "psm",
+                "package_key": "psm-0.1.32",
+                "kind": "normal",
+                "features": [],
+                "uses_default_features": true,
+                "optional": false,
+                "target": "aarch64-apple-darwin",
+                "tree": "target"
+              },
+              {
+                "name": "psm",
+                "package_key": "psm-0.1.32",
+                "kind": "normal",
+                "features": [],
+                "uses_default_features": true,
+                "optional": false,
+                "target": "aarch64-pc-windows-msvc",
+                "tree": "target"
+              },
+              {
+                "name": "psm",
+                "package_key": "psm-0.1.32",
+                "kind": "normal",
+                "features": [],
+                "uses_default_features": true,
+                "optional": false,
+                "target": "aarch64-unknown-linux-gnu",
+                "tree": "target"
+              },
+              {
+                "name": "psm",
+                "package_key": "psm-0.1.32",
+                "kind": "normal",
+                "features": [],
+                "uses_default_features": true,
+                "optional": false,
+                "target": "x86_64-apple-darwin",
+                "tree": "target"
+              },
+              {
+                "name": "psm",
+                "package_key": "psm-0.1.32",
+                "kind": "normal",
+                "features": [],
+                "uses_default_features": true,
+                "optional": false,
+                "target": "x86_64-pc-windows-msvc",
+                "tree": "target"
+              },
+              {
+                "name": "psm",
+                "package_key": "psm-0.1.32",
+                "kind": "normal",
+                "features": [],
+                "uses_default_features": true,
+                "optional": false,
+                "target": "x86_64-unknown-linux-gnu",
+                "tree": "target"
+              },
+              {
+                "name": "stacker",
+                "package_key": "stacker-0.1.25",
+                "kind": "normal",
+                "features": [],
+                "uses_default_features": true,
+                "optional": false,
+                "target": "aarch64-apple-darwin",
+                "tree": "target"
+              },
+              {
+                "name": "stacker",
+                "package_key": "stacker-0.1.25",
+                "kind": "normal",
+                "features": [],
+                "uses_default_features": true,
+                "optional": false,
+                "target": "aarch64-pc-windows-msvc",
+                "tree": "target"
+              },
+              {
+                "name": "stacker",
+                "package_key": "stacker-0.1.25",
+                "kind": "normal",
+                "features": [],
+                "uses_default_features": true,
+                "optional": false,
+                "target": "aarch64-unknown-linux-gnu",
+                "tree": "target"
+              },
+              {
+                "name": "stacker",
+                "package_key": "stacker-0.1.25",
+                "kind": "normal",
+                "features": [],
+                "uses_default_features": true,
+                "optional": false,
+                "target": "x86_64-apple-darwin",
+                "tree": "target"
+              },
+              {
+                "name": "stacker",
+                "package_key": "stacker-0.1.25",
+                "kind": "normal",
+                "features": [],
+                "uses_default_features": true,
+                "optional": false,
+                "target": "x86_64-pc-windows-msvc",
+                "tree": "target"
+              },
+              {
+                "name": "stacker",
+                "package_key": "stacker-0.1.25",
+                "kind": "normal",
+                "features": [],
+                "uses_default_features": true,
+                "optional": false,
+                "target": "x86_64-unknown-linux-gnu",
+                "tree": "target"
+              }
+            ],
+            "build_dependencies": [],
+            "features": []
+          },
+          "psm-0.1.32": {
+            "runtime_dependencies": [],
+            "build_dependencies": [
+              {
+                "name": "ar_archive_writer",
+                "package_key": "ar_archive_writer-0.5.5",
+                "kind": "build",
+                "features": [],
+                "uses_default_features": true,
+                "optional": false,
+                "target": null,
+                "tree": "host"
+              },
+              {
+                "name": "cc",
+                "package_key": "cc-1.12.0",
+                "kind": "build",
+                "features": [],
+                "uses_default_features": true,
+                "optional": false,
+                "target": null,
+                "tree": "host"
+              }
+            ],
             "features": []
           },
           "ring-0.17.14": {
@@ -8584,7 +9045,7 @@
               },
               {
                 "name": "libc",
-                "package_key": "libc-0.2.190",
+                "package_key": "libc-0.2.191",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": false,
@@ -8594,7 +9055,7 @@
               },
               {
                 "name": "libc",
-                "package_key": "libc-0.2.190",
+                "package_key": "libc-0.2.191",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": false,
@@ -8616,7 +9077,7 @@
             "build_dependencies": [
               {
                 "name": "cc",
-                "package_key": "cc-1.6.0",
+                "package_key": "cc-1.12.0",
                 "kind": "build",
                 "features": [],
                 "uses_default_features": false,
@@ -8631,11 +9092,11 @@
               "dev_urandom_fallback"
             ]
           },
-          "rustls-native-certs-0.8.4": {
+          "rustls-native-certs-0.8.5": {
             "runtime_dependencies": [
               {
                 "name": "openssl_probe",
-                "package_key": "openssl-probe-0.2.1",
+                "package_key": "openssl-probe-0.2.2",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": true,
@@ -8645,7 +9106,7 @@
               },
               {
                 "name": "pki_types",
-                "package_key": "rustls-pki-types-1.15.1",
+                "package_key": "rustls-pki-types-1.16.0",
                 "kind": "normal",
                 "features": [
                   "std"
@@ -8658,16 +9119,63 @@
             ],
             "build_dependencies": [],
             "features": []
+          },
+          "stacker-0.1.25": {
+            "runtime_dependencies": [
+              {
+                "name": "cfg_if",
+                "package_key": "cfg-if-1.0.5",
+                "kind": "normal",
+                "features": [],
+                "uses_default_features": true,
+                "optional": false,
+                "target": null,
+                "tree": "target"
+              },
+              {
+                "name": "libc",
+                "package_key": "libc-0.2.191",
+                "kind": "normal",
+                "features": [],
+                "uses_default_features": true,
+                "optional": false,
+                "target": null,
+                "tree": "target"
+              },
+              {
+                "name": "psm",
+                "package_key": "psm-0.1.32",
+                "kind": "normal",
+                "features": [],
+                "uses_default_features": true,
+                "optional": false,
+                "target": null,
+                "tree": "target"
+              }
+            ],
+            "build_dependencies": [
+              {
+                "name": "cc",
+                "package_key": "cc-1.12.0",
+                "kind": "build",
+                "features": [],
+                "uses_default_features": true,
+                "optional": false,
+                "target": null,
+                "tree": "host"
+              }
+            ],
+            "features": []
           }
         }
       },
       "aarch64-unknown-linux-musl": {
         "overrides": {
-          "blake3-1.8.7": {
+          "blake3-1.8.8": {
             "runtime_dependencies": [
               {
                 "name": "arrayvec",
-                "package_key": "arrayvec-0.7.8",
+                "package_key": "arrayvec-0.7.9",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": false,
@@ -8687,7 +9195,7 @@
               },
               {
                 "name": "constant_time_eq",
-                "package_key": "constant_time_eq-0.4.2",
+                "package_key": "constant_time_eq-0.6.2",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": false,
@@ -8699,7 +9207,7 @@
             "build_dependencies": [
               {
                 "name": "cc",
-                "package_key": "cc-1.6.0",
+                "package_key": "cc-1.12.0",
                 "kind": "build",
                 "features": [],
                 "uses_default_features": true,
@@ -8717,7 +9225,7 @@
             "runtime_dependencies": [
               {
                 "name": "libc",
-                "package_key": "libc-0.2.190",
+                "package_key": "libc-0.2.191",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": false,
@@ -8727,7 +9235,7 @@
               },
               {
                 "name": "libc",
-                "package_key": "libc-0.2.190",
+                "package_key": "libc-0.2.191",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": false,
@@ -8737,7 +9245,7 @@
               },
               {
                 "name": "libc",
-                "package_key": "libc-0.2.190",
+                "package_key": "libc-0.2.191",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": false,
@@ -8747,7 +9255,7 @@
               },
               {
                 "name": "libc",
-                "package_key": "libc-0.2.190",
+                "package_key": "libc-0.2.191",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": false,
@@ -8793,7 +9301,7 @@
               },
               {
                 "name": "zeroize",
-                "package_key": "zeroize-1.9.1",
+                "package_key": "zeroize-1.9.2",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": false,
@@ -8828,7 +9336,12 @@
               "fallback"
             ]
           },
-          "openssl-probe-0.2.1": {
+          "openssl-probe-0.2.2": {
+            "runtime_dependencies": [],
+            "build_dependencies": [],
+            "features": []
+          },
+          "pest_stack_guard-1.0.1": {
             "runtime_dependencies": [],
             "build_dependencies": [],
             "features": []
@@ -8857,7 +9370,7 @@
               },
               {
                 "name": "libc",
-                "package_key": "libc-0.2.190",
+                "package_key": "libc-0.2.191",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": false,
@@ -8867,7 +9380,7 @@
               },
               {
                 "name": "libc",
-                "package_key": "libc-0.2.190",
+                "package_key": "libc-0.2.191",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": false,
@@ -8889,7 +9402,7 @@
             "build_dependencies": [
               {
                 "name": "cc",
-                "package_key": "cc-1.6.0",
+                "package_key": "cc-1.12.0",
                 "kind": "build",
                 "features": [],
                 "uses_default_features": false,
@@ -8904,11 +9417,11 @@
               "dev_urandom_fallback"
             ]
           },
-          "rustls-native-certs-0.8.4": {
+          "rustls-native-certs-0.8.5": {
             "runtime_dependencies": [
               {
                 "name": "openssl_probe",
-                "package_key": "openssl-probe-0.2.1",
+                "package_key": "openssl-probe-0.2.2",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": true,
@@ -8918,7 +9431,7 @@
               },
               {
                 "name": "pki_types",
-                "package_key": "rustls-pki-types-1.15.1",
+                "package_key": "rustls-pki-types-1.16.0",
                 "kind": "normal",
                 "features": [
                   "std"
@@ -8936,11 +9449,30 @@
       },
       "x86_64-apple-darwin": {
         "overrides": {
-          "blake3-1.8.7": {
+          "ar_archive_writer-0.5.5": {
+            "runtime_dependencies": [
+              {
+                "name": "object",
+                "package_key": "object-0.39.1",
+                "kind": "normal",
+                "features": [
+                  "read",
+                  "std"
+                ],
+                "uses_default_features": false,
+                "optional": false,
+                "target": null,
+                "tree": "target"
+              }
+            ],
+            "build_dependencies": [],
+            "features": []
+          },
+          "blake3-1.8.8": {
             "runtime_dependencies": [
               {
                 "name": "arrayvec",
-                "package_key": "arrayvec-0.7.8",
+                "package_key": "arrayvec-0.7.9",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": false,
@@ -8960,7 +9492,7 @@
               },
               {
                 "name": "constant_time_eq",
-                "package_key": "constant_time_eq-0.4.2",
+                "package_key": "constant_time_eq-0.6.2",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": false,
@@ -8982,7 +9514,7 @@
             "build_dependencies": [
               {
                 "name": "cc",
-                "package_key": "cc-1.6.0",
+                "package_key": "cc-1.12.0",
                 "kind": "build",
                 "features": [],
                 "uses_default_features": true,
@@ -9010,7 +9542,7 @@
               },
               {
                 "name": "libc",
-                "package_key": "libc-0.2.190",
+                "package_key": "libc-0.2.191",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": true,
@@ -9097,7 +9629,7 @@
               },
               {
                 "name": "zeroize",
-                "package_key": "zeroize-1.9.1",
+                "package_key": "zeroize-1.9.2",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": false,
@@ -9181,6 +9713,184 @@
               "fallback"
             ]
           },
+          "object-0.39.1": {
+            "runtime_dependencies": [
+              {
+                "name": "memchr",
+                "package_key": "memchr-2.8.3",
+                "kind": "normal",
+                "features": [],
+                "uses_default_features": false,
+                "optional": false,
+                "target": null,
+                "tree": "target"
+              }
+            ],
+            "build_dependencies": [],
+            "features": [
+              "archive",
+              "coff",
+              "elf",
+              "macho",
+              "pe",
+              "read",
+              "read_core",
+              "std",
+              "xcoff"
+            ]
+          },
+          "pest_stack_guard-1.0.1": {
+            "runtime_dependencies": [
+              {
+                "name": "psm",
+                "package_key": "psm-0.1.32",
+                "kind": "normal",
+                "features": [],
+                "uses_default_features": true,
+                "optional": false,
+                "target": "aarch64-apple-darwin",
+                "tree": "target"
+              },
+              {
+                "name": "psm",
+                "package_key": "psm-0.1.32",
+                "kind": "normal",
+                "features": [],
+                "uses_default_features": true,
+                "optional": false,
+                "target": "aarch64-pc-windows-msvc",
+                "tree": "target"
+              },
+              {
+                "name": "psm",
+                "package_key": "psm-0.1.32",
+                "kind": "normal",
+                "features": [],
+                "uses_default_features": true,
+                "optional": false,
+                "target": "aarch64-unknown-linux-gnu",
+                "tree": "target"
+              },
+              {
+                "name": "psm",
+                "package_key": "psm-0.1.32",
+                "kind": "normal",
+                "features": [],
+                "uses_default_features": true,
+                "optional": false,
+                "target": "x86_64-apple-darwin",
+                "tree": "target"
+              },
+              {
+                "name": "psm",
+                "package_key": "psm-0.1.32",
+                "kind": "normal",
+                "features": [],
+                "uses_default_features": true,
+                "optional": false,
+                "target": "x86_64-pc-windows-msvc",
+                "tree": "target"
+              },
+              {
+                "name": "psm",
+                "package_key": "psm-0.1.32",
+                "kind": "normal",
+                "features": [],
+                "uses_default_features": true,
+                "optional": false,
+                "target": "x86_64-unknown-linux-gnu",
+                "tree": "target"
+              },
+              {
+                "name": "stacker",
+                "package_key": "stacker-0.1.25",
+                "kind": "normal",
+                "features": [],
+                "uses_default_features": true,
+                "optional": false,
+                "target": "aarch64-apple-darwin",
+                "tree": "target"
+              },
+              {
+                "name": "stacker",
+                "package_key": "stacker-0.1.25",
+                "kind": "normal",
+                "features": [],
+                "uses_default_features": true,
+                "optional": false,
+                "target": "aarch64-pc-windows-msvc",
+                "tree": "target"
+              },
+              {
+                "name": "stacker",
+                "package_key": "stacker-0.1.25",
+                "kind": "normal",
+                "features": [],
+                "uses_default_features": true,
+                "optional": false,
+                "target": "aarch64-unknown-linux-gnu",
+                "tree": "target"
+              },
+              {
+                "name": "stacker",
+                "package_key": "stacker-0.1.25",
+                "kind": "normal",
+                "features": [],
+                "uses_default_features": true,
+                "optional": false,
+                "target": "x86_64-apple-darwin",
+                "tree": "target"
+              },
+              {
+                "name": "stacker",
+                "package_key": "stacker-0.1.25",
+                "kind": "normal",
+                "features": [],
+                "uses_default_features": true,
+                "optional": false,
+                "target": "x86_64-pc-windows-msvc",
+                "tree": "target"
+              },
+              {
+                "name": "stacker",
+                "package_key": "stacker-0.1.25",
+                "kind": "normal",
+                "features": [],
+                "uses_default_features": true,
+                "optional": false,
+                "target": "x86_64-unknown-linux-gnu",
+                "tree": "target"
+              }
+            ],
+            "build_dependencies": [],
+            "features": []
+          },
+          "psm-0.1.32": {
+            "runtime_dependencies": [],
+            "build_dependencies": [
+              {
+                "name": "ar_archive_writer",
+                "package_key": "ar_archive_writer-0.5.5",
+                "kind": "build",
+                "features": [],
+                "uses_default_features": true,
+                "optional": false,
+                "target": null,
+                "tree": "host"
+              },
+              {
+                "name": "cc",
+                "package_key": "cc-1.12.0",
+                "kind": "build",
+                "features": [],
+                "uses_default_features": true,
+                "optional": false,
+                "target": null,
+                "tree": "host"
+              }
+            ],
+            "features": []
+          },
           "ring-0.17.14": {
             "runtime_dependencies": [
               {
@@ -9217,7 +9927,7 @@
             "build_dependencies": [
               {
                 "name": "cc",
-                "package_key": "cc-1.6.0",
+                "package_key": "cc-1.12.0",
                 "kind": "build",
                 "features": [],
                 "uses_default_features": false,
@@ -9232,11 +9942,11 @@
               "dev_urandom_fallback"
             ]
           },
-          "rustls-native-certs-0.8.4": {
+          "rustls-native-certs-0.8.5": {
             "runtime_dependencies": [
               {
                 "name": "pki_types",
-                "package_key": "rustls-pki-types-1.15.1",
+                "package_key": "rustls-pki-types-1.16.0",
                 "kind": "normal",
                 "features": [
                   "std"
@@ -9294,7 +10004,7 @@
               },
               {
                 "name": "libc",
-                "package_key": "libc-0.2.190",
+                "package_key": "libc-0.2.191",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": true,
@@ -9335,7 +10045,7 @@
               },
               {
                 "name": "libc",
-                "package_key": "libc-0.2.190",
+                "package_key": "libc-0.2.191",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": true,
@@ -9346,16 +10056,82 @@
             ],
             "build_dependencies": [],
             "features": []
+          },
+          "stacker-0.1.25": {
+            "runtime_dependencies": [
+              {
+                "name": "cfg_if",
+                "package_key": "cfg-if-1.0.5",
+                "kind": "normal",
+                "features": [],
+                "uses_default_features": true,
+                "optional": false,
+                "target": null,
+                "tree": "target"
+              },
+              {
+                "name": "libc",
+                "package_key": "libc-0.2.191",
+                "kind": "normal",
+                "features": [],
+                "uses_default_features": true,
+                "optional": false,
+                "target": null,
+                "tree": "target"
+              },
+              {
+                "name": "psm",
+                "package_key": "psm-0.1.32",
+                "kind": "normal",
+                "features": [],
+                "uses_default_features": true,
+                "optional": false,
+                "target": null,
+                "tree": "target"
+              }
+            ],
+            "build_dependencies": [
+              {
+                "name": "cc",
+                "package_key": "cc-1.12.0",
+                "kind": "build",
+                "features": [],
+                "uses_default_features": true,
+                "optional": false,
+                "target": null,
+                "tree": "host"
+              }
+            ],
+            "features": []
           }
         }
       },
       "x86_64-unknown-linux-gnu": {
         "overrides": {
-          "blake3-1.8.7": {
+          "ar_archive_writer-0.5.5": {
+            "runtime_dependencies": [
+              {
+                "name": "object",
+                "package_key": "object-0.39.1",
+                "kind": "normal",
+                "features": [
+                  "read",
+                  "std"
+                ],
+                "uses_default_features": false,
+                "optional": false,
+                "target": null,
+                "tree": "target"
+              }
+            ],
+            "build_dependencies": [],
+            "features": []
+          },
+          "blake3-1.8.8": {
             "runtime_dependencies": [
               {
                 "name": "arrayvec",
-                "package_key": "arrayvec-0.7.8",
+                "package_key": "arrayvec-0.7.9",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": false,
@@ -9375,7 +10151,7 @@
               },
               {
                 "name": "constant_time_eq",
-                "package_key": "constant_time_eq-0.4.2",
+                "package_key": "constant_time_eq-0.6.2",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": false,
@@ -9397,7 +10173,7 @@
             "build_dependencies": [
               {
                 "name": "cc",
-                "package_key": "cc-1.6.0",
+                "package_key": "cc-1.12.0",
                 "kind": "build",
                 "features": [],
                 "uses_default_features": true,
@@ -9475,7 +10251,7 @@
               },
               {
                 "name": "zeroize",
-                "package_key": "zeroize-1.9.1",
+                "package_key": "zeroize-1.9.2",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": false,
@@ -9548,9 +10324,187 @@
               "fallback"
             ]
           },
-          "openssl-probe-0.2.1": {
+          "object-0.39.1": {
+            "runtime_dependencies": [
+              {
+                "name": "memchr",
+                "package_key": "memchr-2.8.3",
+                "kind": "normal",
+                "features": [],
+                "uses_default_features": false,
+                "optional": false,
+                "target": null,
+                "tree": "target"
+              }
+            ],
+            "build_dependencies": [],
+            "features": [
+              "archive",
+              "coff",
+              "elf",
+              "macho",
+              "pe",
+              "read",
+              "read_core",
+              "std",
+              "xcoff"
+            ]
+          },
+          "openssl-probe-0.2.2": {
             "runtime_dependencies": [],
             "build_dependencies": [],
+            "features": []
+          },
+          "pest_stack_guard-1.0.1": {
+            "runtime_dependencies": [
+              {
+                "name": "psm",
+                "package_key": "psm-0.1.32",
+                "kind": "normal",
+                "features": [],
+                "uses_default_features": true,
+                "optional": false,
+                "target": "aarch64-apple-darwin",
+                "tree": "target"
+              },
+              {
+                "name": "psm",
+                "package_key": "psm-0.1.32",
+                "kind": "normal",
+                "features": [],
+                "uses_default_features": true,
+                "optional": false,
+                "target": "aarch64-pc-windows-msvc",
+                "tree": "target"
+              },
+              {
+                "name": "psm",
+                "package_key": "psm-0.1.32",
+                "kind": "normal",
+                "features": [],
+                "uses_default_features": true,
+                "optional": false,
+                "target": "aarch64-unknown-linux-gnu",
+                "tree": "target"
+              },
+              {
+                "name": "psm",
+                "package_key": "psm-0.1.32",
+                "kind": "normal",
+                "features": [],
+                "uses_default_features": true,
+                "optional": false,
+                "target": "x86_64-apple-darwin",
+                "tree": "target"
+              },
+              {
+                "name": "psm",
+                "package_key": "psm-0.1.32",
+                "kind": "normal",
+                "features": [],
+                "uses_default_features": true,
+                "optional": false,
+                "target": "x86_64-pc-windows-msvc",
+                "tree": "target"
+              },
+              {
+                "name": "psm",
+                "package_key": "psm-0.1.32",
+                "kind": "normal",
+                "features": [],
+                "uses_default_features": true,
+                "optional": false,
+                "target": "x86_64-unknown-linux-gnu",
+                "tree": "target"
+              },
+              {
+                "name": "stacker",
+                "package_key": "stacker-0.1.25",
+                "kind": "normal",
+                "features": [],
+                "uses_default_features": true,
+                "optional": false,
+                "target": "aarch64-apple-darwin",
+                "tree": "target"
+              },
+              {
+                "name": "stacker",
+                "package_key": "stacker-0.1.25",
+                "kind": "normal",
+                "features": [],
+                "uses_default_features": true,
+                "optional": false,
+                "target": "aarch64-pc-windows-msvc",
+                "tree": "target"
+              },
+              {
+                "name": "stacker",
+                "package_key": "stacker-0.1.25",
+                "kind": "normal",
+                "features": [],
+                "uses_default_features": true,
+                "optional": false,
+                "target": "aarch64-unknown-linux-gnu",
+                "tree": "target"
+              },
+              {
+                "name": "stacker",
+                "package_key": "stacker-0.1.25",
+                "kind": "normal",
+                "features": [],
+                "uses_default_features": true,
+                "optional": false,
+                "target": "x86_64-apple-darwin",
+                "tree": "target"
+              },
+              {
+                "name": "stacker",
+                "package_key": "stacker-0.1.25",
+                "kind": "normal",
+                "features": [],
+                "uses_default_features": true,
+                "optional": false,
+                "target": "x86_64-pc-windows-msvc",
+                "tree": "target"
+              },
+              {
+                "name": "stacker",
+                "package_key": "stacker-0.1.25",
+                "kind": "normal",
+                "features": [],
+                "uses_default_features": true,
+                "optional": false,
+                "target": "x86_64-unknown-linux-gnu",
+                "tree": "target"
+              }
+            ],
+            "build_dependencies": [],
+            "features": []
+          },
+          "psm-0.1.32": {
+            "runtime_dependencies": [],
+            "build_dependencies": [
+              {
+                "name": "ar_archive_writer",
+                "package_key": "ar_archive_writer-0.5.5",
+                "kind": "build",
+                "features": [],
+                "uses_default_features": true,
+                "optional": false,
+                "target": null,
+                "tree": "host"
+              },
+              {
+                "name": "cc",
+                "package_key": "cc-1.12.0",
+                "kind": "build",
+                "features": [],
+                "uses_default_features": true,
+                "optional": false,
+                "target": null,
+                "tree": "host"
+              }
+            ],
             "features": []
           },
           "ring-0.17.14": {
@@ -9589,7 +10543,7 @@
             "build_dependencies": [
               {
                 "name": "cc",
-                "package_key": "cc-1.6.0",
+                "package_key": "cc-1.12.0",
                 "kind": "build",
                 "features": [],
                 "uses_default_features": false,
@@ -9604,11 +10558,11 @@
               "dev_urandom_fallback"
             ]
           },
-          "rustls-native-certs-0.8.4": {
+          "rustls-native-certs-0.8.5": {
             "runtime_dependencies": [
               {
                 "name": "openssl_probe",
-                "package_key": "openssl-probe-0.2.1",
+                "package_key": "openssl-probe-0.2.2",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": true,
@@ -9618,7 +10572,7 @@
               },
               {
                 "name": "pki_types",
-                "package_key": "rustls-pki-types-1.15.1",
+                "package_key": "rustls-pki-types-1.16.0",
                 "kind": "normal",
                 "features": [
                   "std"
@@ -9631,16 +10585,63 @@
             ],
             "build_dependencies": [],
             "features": []
+          },
+          "stacker-0.1.25": {
+            "runtime_dependencies": [
+              {
+                "name": "cfg_if",
+                "package_key": "cfg-if-1.0.5",
+                "kind": "normal",
+                "features": [],
+                "uses_default_features": true,
+                "optional": false,
+                "target": null,
+                "tree": "target"
+              },
+              {
+                "name": "libc",
+                "package_key": "libc-0.2.191",
+                "kind": "normal",
+                "features": [],
+                "uses_default_features": true,
+                "optional": false,
+                "target": null,
+                "tree": "target"
+              },
+              {
+                "name": "psm",
+                "package_key": "psm-0.1.32",
+                "kind": "normal",
+                "features": [],
+                "uses_default_features": true,
+                "optional": false,
+                "target": null,
+                "tree": "target"
+              }
+            ],
+            "build_dependencies": [
+              {
+                "name": "cc",
+                "package_key": "cc-1.12.0",
+                "kind": "build",
+                "features": [],
+                "uses_default_features": true,
+                "optional": false,
+                "target": null,
+                "tree": "host"
+              }
+            ],
+            "features": []
           }
         }
       },
       "x86_64-unknown-linux-musl": {
         "overrides": {
-          "blake3-1.8.7": {
+          "blake3-1.8.8": {
             "runtime_dependencies": [
               {
                 "name": "arrayvec",
-                "package_key": "arrayvec-0.7.8",
+                "package_key": "arrayvec-0.7.9",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": false,
@@ -9660,7 +10661,7 @@
               },
               {
                 "name": "constant_time_eq",
-                "package_key": "constant_time_eq-0.4.2",
+                "package_key": "constant_time_eq-0.6.2",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": false,
@@ -9682,7 +10683,7 @@
             "build_dependencies": [
               {
                 "name": "cc",
-                "package_key": "cc-1.6.0",
+                "package_key": "cc-1.12.0",
                 "kind": "build",
                 "features": [],
                 "uses_default_features": true,
@@ -9760,7 +10761,7 @@
               },
               {
                 "name": "zeroize",
-                "package_key": "zeroize-1.9.1",
+                "package_key": "zeroize-1.9.2",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": false,
@@ -9833,7 +10834,12 @@
               "fallback"
             ]
           },
-          "openssl-probe-0.2.1": {
+          "openssl-probe-0.2.2": {
+            "runtime_dependencies": [],
+            "build_dependencies": [],
+            "features": []
+          },
+          "pest_stack_guard-1.0.1": {
             "runtime_dependencies": [],
             "build_dependencies": [],
             "features": []
@@ -9874,7 +10880,7 @@
             "build_dependencies": [
               {
                 "name": "cc",
-                "package_key": "cc-1.6.0",
+                "package_key": "cc-1.12.0",
                 "kind": "build",
                 "features": [],
                 "uses_default_features": false,
@@ -9889,11 +10895,11 @@
               "dev_urandom_fallback"
             ]
           },
-          "rustls-native-certs-0.8.4": {
+          "rustls-native-certs-0.8.5": {
             "runtime_dependencies": [
               {
                 "name": "openssl_probe",
-                "package_key": "openssl-probe-0.2.1",
+                "package_key": "openssl-probe-0.2.2",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": true,
@@ -9903,7 +10909,7 @@
               },
               {
                 "name": "pki_types",
-                "package_key": "rustls-pki-types-1.15.1",
+                "package_key": "rustls-pki-types-1.16.0",
                 "kind": "normal",
                 "features": [
                   "std"
@@ -9922,21 +10928,24 @@
     }
   },
   "per_crate": {
-    "ahash-0.8.12": {
+    "ahash-0.8.15": {
       "edition": "2018",
       "build_script": "build.rs"
     },
     "aho-corasick-1.1.5": {
       "edition": "2021"
     },
-    "allocator-api2-0.2.21": {
+    "allocator-api2-0.2.22": {
       "edition": "2018"
     },
-    "anyhow-1.0.104": {
+    "anyhow-1.0.105": {
       "edition": "2021",
       "build_script": "build.rs"
     },
-    "arrayvec-0.7.8": {
+    "ar_archive_writer-0.5.5": {
+      "edition": "2024"
+    },
+    "arrayvec-0.7.9": {
       "edition": "2018"
     },
     "async-broadcast-0.7.2": {
@@ -9971,17 +10980,17 @@
     "bitflags-2.13.2": {
       "edition": "2021"
     },
-    "blake3-1.8.7": {
+    "blake3-1.8.8": {
       "edition": "2024",
       "build_script": "build.rs"
     },
     "block-buffer-0.10.4": {
       "edition": "2018"
     },
-    "bytes-1.12.1": {
+    "bytes-1.12.2": {
       "edition": "2021"
     },
-    "cc-1.6.0": {
+    "cc-1.12.0": {
       "edition": "2021"
     },
     "cfg-if-1.0.5": {
@@ -9993,8 +11002,9 @@
     "const-oid-0.9.6": {
       "edition": "2021"
     },
-    "constant_time_eq-0.4.2": {
-      "edition": "2024"
+    "constant_time_eq-0.6.2": {
+      "edition": "2021",
+      "build_script": "build.rs"
     },
     "core-foundation-0.10.1": {
       "edition": "2021"
@@ -10058,10 +11068,10 @@
       "edition": "2024",
       "proc_macro": true
     },
-    "equivalent-1.0.2": {
+    "equivalent-1.0.3": {
       "edition": "2015"
     },
-    "errno-0.3.14": {
+    "errno-0.3.15": {
       "edition": "2018"
     },
     "event-listener-5.4.2": {
@@ -10070,7 +11080,7 @@
     "event-listener-strategy-0.5.4": {
       "edition": "2021"
     },
-    "find-msvc-tools-0.1.14": {
+    "find-msvc-tools-0.1.16": {
       "edition": "2021"
     },
     "fnv-1.0.7": {
@@ -10083,7 +11093,10 @@
     "foldhash-0.1.5": {
       "edition": "2021"
     },
-    "form_urlencoded-1.2.2": {
+    "foldhash-0.2.0": {
+      "edition": "2021"
+    },
+    "form_urlencoded-1.2.3": {
       "edition": "2018"
     },
     "futures-0.3.34": {
@@ -10114,14 +11127,14 @@
     "futures-util-0.3.34": {
       "edition": "2018"
     },
-    "gen-macros-0.1.51": {
+    "gen-macros-0.1.59": {
       "edition": "2024",
       "proc_macro": true
     },
-    "gen-platform-0.1.51": {
+    "gen-platform-0.1.59": {
       "edition": "2024"
     },
-    "gen-types-0.1.51": {
+    "gen-types-0.1.59": {
       "edition": "2024"
     },
     "generic-array-0.14.7": {
@@ -10131,10 +11144,6 @@
     "getrandom-0.2.17": {
       "edition": "2018"
     },
-    "getrandom-0.3.4": {
-      "edition": "2021",
-      "build_script": "build.rs"
-    },
     "getrandom-0.4.3": {
       "edition": "2024",
       "build_script": "build.rs"
@@ -10142,7 +11151,7 @@
     "hashbrown-0.15.5": {
       "edition": "2021"
     },
-    "hashbrown-0.17.1": {
+    "hashbrown-0.17.2": {
       "edition": "2024"
     },
     "headers-0.4.2": {
@@ -10173,7 +11182,7 @@
     "httpdate-1.0.3": {
       "edition": "2021"
     },
-    "hyper-1.12.0": {
+    "hyper-1.13.0": {
       "edition": "2021"
     },
     "hyper-http-proxy-1.2.0": {
@@ -10200,10 +11209,10 @@
     "instant-0.1.13": {
       "edition": "2018"
     },
-    "inventory-0.3.24": {
+    "inventory-0.3.25": {
       "edition": "2021"
     },
-    "itoa-1.0.18": {
+    "itoa-1.0.19": {
       "edition": "2021"
     },
     "json-patch-3.0.1": {
@@ -10251,7 +11260,7 @@
     "lava-core-0.1.7": {
       "edition": "2024"
     },
-    "lava-core-0.2.2": {
+    "lava-core-0.2.5": {
       "edition": "2024"
     },
     "lava-dependency-0.1.5": {
@@ -10263,7 +11272,7 @@
     "lava-eval-0.1.10": {
       "edition": "2024"
     },
-    "lava-operator-0.5.12": {
+    "lava-operator-0.5.13": {
       "edition": "2024",
       "lib_target": {
         "name": "lava_operator",
@@ -10294,29 +11303,29 @@
     "lava-types-0.1.2": {
       "edition": "2024"
     },
-    "lava-viggy-0.1.6": {
+    "lava-viggy-0.1.7": {
       "edition": "2024"
     },
     "lazy_static-1.5.1": {
       "edition": "2015"
     },
-    "libc-0.2.190": {
+    "libc-0.2.191": {
       "edition": "2021",
       "build_script": "build.rs"
     },
     "lock_api-0.4.14": {
       "edition": "2021"
     },
-    "log-0.4.34": {
+    "log-0.4.35": {
       "edition": "2021"
     },
-    "magma-config-0.1.34": {
+    "magma-config-0.1.48": {
       "edition": "2024"
     },
     "magma-lava-0.2.7": {
       "edition": "2024"
     },
-    "magma-types-0.1.34": {
+    "magma-types-0.1.48": {
       "edition": "2024"
     },
     "matchers-0.2.0": {
@@ -10325,10 +11334,10 @@
     "memchr-2.8.3": {
       "edition": "2021"
     },
-    "mime-0.3.17": {
+    "mime-0.3.18": {
       "edition": "2015"
     },
-    "mio-1.2.4": {
+    "mio-1.2.5": {
       "edition": "2021"
     },
     "nu-ansi-term-0.50.3": {
@@ -10338,10 +11347,14 @@
       "edition": "2021",
       "build_script": "build.rs"
     },
+    "object-0.39.1": {
+      "edition": "2018",
+      "build_script": "build.rs"
+    },
     "once_cell-1.21.4": {
       "edition": "2021"
     },
-    "openssl-probe-0.2.1": {
+    "openssl-probe-0.2.2": {
       "edition": "2021"
     },
     "ordered-float-2.10.1": {
@@ -10363,27 +11376,31 @@
     "percent-encoding-2.3.2": {
       "edition": "2018"
     },
-    "pest-2.9.2": {
+    "pest-2.9.7": {
+      "edition": "2024"
+    },
+    "pest_derive-2.9.7": {
+      "edition": "2024",
+      "proc_macro": true
+    },
+    "pest_generator-2.9.7": {
+      "edition": "2024"
+    },
+    "pest_meta-2.9.7": {
+      "edition": "2024"
+    },
+    "pest_stack_guard-1.0.1": {
+      "edition": "2021",
+      "build_script": "build.rs"
+    },
+    "pin-project-1.2.0": {
       "edition": "2021"
     },
-    "pest_derive-2.9.2": {
+    "pin-project-internal-1.2.0": {
       "edition": "2021",
       "proc_macro": true
     },
-    "pest_generator-2.9.2": {
-      "edition": "2021"
-    },
-    "pest_meta-2.9.2": {
-      "edition": "2021"
-    },
-    "pin-project-1.1.13": {
-      "edition": "2021"
-    },
-    "pin-project-internal-1.1.13": {
-      "edition": "2021",
-      "proc_macro": true
-    },
-    "pin-project-lite-0.2.17": {
+    "pin-project-lite-0.2.18": {
       "edition": "2018"
     },
     "pkcs8-0.10.2": {
@@ -10393,6 +11410,10 @@
       "edition": "2021"
     },
     "proc-macro2-1.0.107": {
+      "edition": "2021",
+      "build_script": "build.rs"
+    },
+    "psm-0.1.32": {
       "edition": "2021",
       "build_script": "build.rs"
     },
@@ -10409,13 +11430,13 @@
     "rand_core-0.6.4": {
       "edition": "2018"
     },
-    "regex-1.13.1": {
+    "regex-1.13.2": {
       "edition": "2021"
     },
-    "regex-automata-0.4.18": {
+    "regex-automata-0.4.19": {
       "edition": "2021"
     },
-    "regex-syntax-0.8.11": {
+    "regex-syntax-0.8.12": {
       "edition": "2021"
     },
     "ring-0.17.14": {
@@ -10426,25 +11447,30 @@
     "rustc_version-0.4.1": {
       "edition": "2018"
     },
-    "rustls-0.23.45": {
+    "rustls-0.23.46": {
       "edition": "2021",
       "build_script": "build.rs"
     },
-    "rustls-native-certs-0.8.4": {
+    "rustls-native-certs-0.8.5": {
       "edition": "2021"
     },
     "rustls-pemfile-2.2.0": {
       "edition": "2018"
     },
-    "rustls-pki-types-1.15.1": {
+    "rustls-pki-types-1.16.0": {
       "edition": "2021"
     },
-    "rustls-webpki-0.103.15": {
+    "rustls-webpki-0.103.17": {
       "edition": "2021",
       "lib_target": {
         "name": "webpki",
         "path": "src/lib.rs"
       }
+    },
+    "rustversion-1.0.23": {
+      "edition": "2018",
+      "proc_macro": true,
+      "build_script": "build/build.rs"
     },
     "ryu-1.0.23": {
       "edition": "2021"
@@ -10494,9 +11520,12 @@
         "path": "lib.rs"
       }
     },
-    "serde_json-1.0.151": {
+    "serde_json-1.0.154": {
       "edition": "2021",
       "build_script": "build.rs"
+    },
+    "serde_norway-0.9.42": {
+      "edition": "2021"
     },
     "serde_yaml-0.9.34+deprecated": {
       "edition": "2021"
@@ -10522,7 +11551,7 @@
     "slab-0.4.12": {
       "edition": "2018"
     },
-    "smallvec-1.16.2": {
+    "smallvec-1.16.6": {
       "edition": "2018"
     },
     "socket2-0.6.5": {
@@ -10530,6 +11559,10 @@
     },
     "spki-0.7.3": {
       "edition": "2021"
+    },
+    "stacker-0.1.25": {
+      "edition": "2021",
+      "build_script": "build.rs"
     },
     "strsim-0.11.1": {
       "edition": "2015"
@@ -10540,7 +11573,7 @@
     "syn-2.0.119": {
       "edition": "2021"
     },
-    "syn-3.0.6": {
+    "syn-3.0.10": {
       "edition": "2021"
     },
     "sync_wrapper-1.0.2": {
@@ -10565,7 +11598,7 @@
     "thread_local-1.1.10": {
       "edition": "2021"
     },
-    "tokio-1.53.2": {
+    "tokio-1.54.1": {
       "edition": "2021"
     },
     "tokio-macros-2.7.2": {
@@ -10575,7 +11608,7 @@
     "tokio-rustls-0.26.6": {
       "edition": "2021"
     },
-    "tokio-util-0.7.19": {
+    "tokio-util-0.7.20": {
       "edition": "2021"
     },
     "tower-0.5.3": {
@@ -10612,10 +11645,10 @@
     "typenum-1.20.1": {
       "edition": "2018"
     },
-    "ucd-trie-0.1.7": {
+    "ucd-trie-0.1.8": {
       "edition": "2021"
     },
-    "unicode-ident-1.0.26": {
+    "unicode-ident-1.0.27": {
       "edition": "2021"
     },
     "unsafe-libyaml-0.2.11": {
@@ -10631,10 +11664,23 @@
         }
       ]
     },
+    "unsafe-libyaml-norway-0.2.15": {
+      "edition": "2021",
+      "binaries": [
+        {
+          "name": "run-emitter-test-suite",
+          "path": "src/bin/run-emitter-test-suite.rs"
+        },
+        {
+          "name": "run-parser-test-suite",
+          "path": "src/bin/run-parser-test-suite.rs"
+        }
+      ]
+    },
     "untrusted-0.9.0": {
       "edition": "2018"
     },
-    "uuid-1.27.0": {
+    "uuid-1.29.3": {
       "edition": "2021"
     },
     "version_check-0.9.5": {
@@ -10643,11 +11689,11 @@
     "want-0.3.2": {
       "edition": "2018"
     },
-    "zerocopy-0.8.60": {
+    "zerocopy-0.8.66": {
       "edition": "2021",
       "build_script": "build.rs"
     },
-    "zeroize-1.9.1": {
+    "zeroize-1.9.2": {
       "edition": "2024"
     },
     "zmij-1.0.23": {
