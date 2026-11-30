@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "cargo_lock_sha256": "0f71a83871ff8ba2825923110b4766afa92defdb6485ec3645a2253587284d83",
+  "cargo_lock_sha256": "76ef2b10443134dcaf97eac5831dafff26089fd8be4c050fb67cf87f7a946c8a",
   "manifest_sha256": {
     "Cargo.toml": "8008b6554462908a585e8393cdad6a3719991d3c531301aa2777191e8d09baed"
   },
@@ -3879,7 +3879,7 @@
           },
           {
             "name": "lava_core",
-            "package_key": "lava-core-0.2.3",
+            "package_key": "lava-core-0.2.2",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -4133,7 +4133,7 @@
         "build_dependencies": [],
         "features": []
       },
-      "lava-core-0.2.3": {
+      "lava-core-0.2.2": {
         "runtime_dependencies": [
           {
             "name": "indexmap",
@@ -10251,7 +10251,7 @@
     "lava-core-0.1.7": {
       "edition": "2024"
     },
-    "lava-core-0.2.3": {
+    "lava-core-0.2.2": {
       "edition": "2024"
     },
     "lava-dependency-0.1.5": {
